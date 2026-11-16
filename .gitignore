@@ -1,0 +1,42 @@
+# === Виртуальные окружения и кэш Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.log
+
+# === Веса нейросетей и бинарные дампы признаков ===
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.npy
+*.data
+
+# === Директории чекпоинтов ===
+checkpoints/
+models/STARS/checkpoints/
+models/SOFA/ckpt/
+models/RMVPE/weights/
+models/pretrained_mandarin_singing/
+
+# === Датасеты и промежуточные аудио/данные ===
+models/datasets/
+models/STARS/data/
+models/SOFA/data*/
+models/SOFA/segments/
+models/benchmark/data/
+
+# === Тяжёлые тестовые сэмплы и отчёты ===
+samples/
+models/tests/reports/
+models/benchmark/reports/
+
+# === Системные файлы ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,806 @@
+а	ɐ_ru
+ангел	a_ru n̪_ru ɟ_ru ɪ_ru ɫ_ru
+ангельский	a_ru n̪_ru ɟ_ru ɪ_ru ʎ_ru s̪_ru c_ru ɪ_ru j_ru
+анечка	a_ru n̪_ru e_ru tɕ_ru k_ru a_ru
+анна	a_ru n̪ː_ru ə_ru
+антракта	ɐ_ru n̪_ru t̪_ru r_ru a_ru k_ru t̪_ru ə_ru
+аня	a_ru ɲ_ru ɲ_ru ə_ru
+б	p_ru ɛ_ru
+байкал	b_ru ɐ_ru j_ru k_ru a_ru ɫ_ru
+бал	b_ru a_ru ɫ_ru
+балы	b_ru ɐ_ru ɫ_ru ɨ_ru
+бед	bʲ_ru e_ru t̪_ru
+беда	bʲ_ru ɪ_ru d̪_ru a_ru
+бедная	bʲ_ru ɪ_ru d̪_ru n̪_ru ə_ru j_ru j_ru ə_ru
+бежишь	bʲ_ru e_ru rː_ru i_ru ʂː_ru
+без	bʲ_ru ɪ_ru s̪_ru
+безоглядно	bʲ_ru e_ru z̪_ru o_ru ɡ_ru ɫ_ru ɫ_ru a_ru d̪_ru n̪_ru o_ru
+безутешной	bʲ_ru e_ru z̪_ru z̪_ru u_ru t̪_ru e_ru ʂ_ru n̪_ru o_ru j_ru
+бей	bʲ_ru e_ru j_ru
+белого	bʲ_ru e_ru ɫ_ru ə_ru v_ru ə_ru
+белой	bʲ_ru e_ru e_ru ɫ_ru ə_ru j_ru
+берега	bʲ_ru ɪ_ru rʲ_ru ɪ_ru ɡ_ru a_ru
+берегов	bʲ_ru ɪ_ru rʲ_ru ɪ_ru ɡ_ru ɡ_ru o_ru f_ru
+берлин	bʲ_ru ɪ_ru r_ru ʎ_ru i_ru i_ru n̪_ru
+бесконечных	bʲ_ru e_ru s̪_ru k_ru o_ru n̪_ru n̪_ru e_ru tɕ_ru n̪_ru ɨ_ru x_ru
+бессмертным	bʲ_ru ɪ_ru s̪ː_ru mʲ_ru e_ru r_ru t̪_ru n̪_ru ɨ_ru m_ru
+билета	bʲ_ru ɪ_ru ʎ_ru e_ru t̪_ru ə_ru
+битвы	bʲ_ru i_ru t̪_ru v_ru ɨ_ru
+блаженно	b_ru ɫ_ru a_ru rː_ru e_ru n̪_ru n̪_ru o_ru
+блестящей	b_ru ʎ_ru ɪ_ru sʲ_ru t̪_ru æ_ru ɕː_ru e_ru j_ru
+бог	b_ru o_ru x_ru
+бога	b_ru o_ru o_ru ɡ_ru ə_ru
+божество	b_ru ə_ru ʐ_ru ɨ_ru s̪_ru t̪_ru v_ru o_ru
+божьего	b_ru o_ru ʐ_ru j_ru ɪ_ru v_ru ə_ru
+болоте	b_ru ɐ_ru ɫ_ru o_ru t̪_ru e_ru
+боль	b_ru o_ru ʎ_ru
+больно	b_ru o_ru ʎ_ru n̪_ru ə_ru
+больше	b_ru o_ru ʎ_ru ʂ_ru ɨ_ru
+большой	b_ru ɐ_ru ʎ_ru ʂ_ru o_ru j_ru
+будет	b_ru u_ru dʲ_ru e_ru t̪_ru
+будете	b_ru u_ru dʲ_ru ɪ_ru t̪_ru e_ru
+будешь	b_ru u_ru dʲ_ru e_ru ʂː_ru
+будто	b_ru u_ru t̪ː_ru ə_ru
+будь	b_ru u_ru t̪_ru
+бы	b_ru ɨ_ru
+бывает	b_ru ɨ_ru v_ru a_ru j_ru ɪ_ru t̪_ru
+бывала	b_ru ɨ_ru v_ru a_ru ɫ_ru ə_ru
+был	b_ru ɨ_ru ɫ_ru
+было	b_ru ɨ_ru ɫ_ru ə_ru
+быстрей	b_ru ɨ_ru s̪_ru t̪_ru rʲ_ru e_ru j_ru
+быть	b_ru ɨ_ru t̪_ru
+бьет	bʲ_ru j_ru ɪ_ru t̪_ru
+в	f_ru
+вагон	v_ru ɐ_ru ɡ_ru o_ru n̪_ru
+вагоном	v_ru ɐ_ru ɡ_ru o_ru n̪_ru ə_ru m_ru
+важно	v_ru a_ru ʐ_ru n̪_ru ə_ru
+вам	v_ru a_ru m_ru
+вами	v_ru a_ru a_ru mʲ_ru ɪ_ru
+вас	v_ru a_ru s̪_ru
+ваш	v_ru a_ru ʂ_ru
+вашем	v_ru a_ru ʂ_ru ɨ_ru m_ru
+ваши	v_ru a_ru ʂ_ru ɨ_ru
+вдаль	v_ru d̪_ru a_ru ʎ_ru
+вдохновлённый	v_ru d̪_ru ə_ru x_ru n̪_ru ɐ_ru v_ru ʎ_ru ɵ_ru n̪ː_ru ɨ_ru j_ru
+вдруг	v_ru d̪_ru r_ru u_ru k_ru
+ведь	vʲ_ru e_ru t̪_ru
+везде	vʲ_ru ɪ_ru ɪ_ru zʲ_ru dʲ_ru e_ru
+везут	vʲ_ru ɪ_ru z̪_ru u_ru t̪_ru
+венчал	vʲ_ru ɪ_ru ɲ_ru tɕ_ru a_ru ɫ_ru
+веришь	vʲ_ru e_ru rʲ_ru ɪ_ru ʂ_ru
+верней	vʲ_ru ɪ_ru r_ru ɲ_ru e_ru j_ru
+вернулась	vʲ_ru ɪ_ru r_ru n̪_ru u_ru ɫ_ru ə_ru sʲ_ru
+верю	vʲ_ru e_ru rʲ_ru u_ru
+весна	vʲ_ru ɪ_ru s̪_ru n̪_ru a_ru
+весной	vʲ_ru ɪ_ru s̪_ru n̪_ru o_ru j_ru
+весть	vʲ_ru e_ru sʲ_ru t̪_ru
+весь	vʲ_ru e_ru sʲ_ru
+ветра	vʲ_ru e_ru t̪_ru r_ru ə_ru
+вечера	vʲ_ru ɪ_ru tɕ_ru ɪ_ru r_ru a_ru
+вечность	vʲ_ru e_ru tɕ_ru n̪_ru ə_ru sʲ_ru t̪_ru
+вздоха	v_ru z̪_ru d̪_ru o_ru x_ru a_ru
+вздохам	v_ru z̪_ru d̪_ru o_ru x_ru ə_ru m_ru
+взлететь	v_ru zʲ_ru ʎ_ru ɪ_ru t̪_ru e_ru t̪_ru
+взмыть	v_ru z̪_ru m_ru ɨ_ru t̪_ru
+виден	vʲ_ru i_ru dʲ_ru dʲ_ru ɪ_ru n̪_ru
+вижу	vʲ_ru i_ru i_ru ʐ_ru ʊ_ru
+виновата	vʲ_ru i_ru n̪_ru o_ru v_ru a_ru t̪_ru a_ru
+виной	vʲ_ru i_ru n̪_ru ə_ru j_ru
+вину	vʲ_ru i_ru n̪_ru u_ru
+вишня	vʲ_ru i_ru ʂ_ru ɲ_ru ə_ru
+влюблены	v_ru ʎ_ru ʊ_ru b_ru ʎ_ru ɪ_ru n̪_ru ɨ_ru
+вместе	v_ru mʲ_ru e_ru sʲ_ru t̪_ru e_ru
+вмиг	v_ru mʲ_ru i_ru ɡ_ru
+во	v_ru ə_ru
+возвращаться	v_ru ə_ru z̪_ru v_ru r_ru ɐ_ru ɕː_ru a_ru t̪_ru s̪ː_ru ə_ru
+возит	v_ru o_ru zʲ_ru ɪ_ru t̪_ru
+вой	v_ru o_ru j_ru
+войну	v_ru ɐ_ru j_ru n̪_ru u_ru
+волком	v_ru o_ru ɫ_ru ɫ_ru k_ru ə_ru m_ru
+волны	v_ru ɐ_ru ɫ_ru n̪_ru ɨ_ru
+волшебный	v_ru ɐ_ru ɫ_ru ʂ_ru ɛ_ru b_ru n̪_ru ɨ_ru j_ru
+вон	v_ru o_ru n̪_ru
+вообще	v_ru ɐ_ru ɐ_ru p_ru ɕː_ru e_ru
+вот	v_ru o_ru t̪_ru
+вперегонки	v_ru pʲ_ru e_ru rʲ_ru e_ru ɡ_ru o_ru n̪_ru k_ru i_ru
+вполне	f_ru p_ru ɐ_ru ʎ_ru ɲ_ru e_ru
+враг	v_ru r_ru a_ru k_ru
+врага	v_ru r_ru ɐ_ru ɡ_ru a_ru
+времени	v_ru rʲ_ru e_ru mʲ_ru mʲ_ru ɪ_ru ɲ_ru ɪ_ru
+время	v_ru rʲ_ru e_ru mʲ_ru a_ru
+вронская	v_ru r_ru o_ru n̪_ru s̪_ru k_ru a_ru a_ru
+все	f_ru sʲ_ru ɵ_ru
+всегда	f_ru sʲ_ru ɪ_ru ɡ_ru d̪_ru a_ru
+всего	f_ru sʲ_ru ɪ_ru v_ru o_ru
+всегопотемнело	v_ru sʲ_ru e_ru ɡ_ru o_ru p_ru o_ru t̪_ru e_ru m_ru n̪_ru e_ru ɫ_ru o_ru
+всей	v_ru sʲ_ru e_ru j_ru
+всем	f_ru sʲ_ru e_ru m_ru
+всему	f_ru sʲ_ru ɪ_ru m_ru u_ru
+всех	f_ru sʲ_ru e_ru x_ru
+вслед	f_ru sʲ_ru ʎ_ru e_ru t̪_ru
+вспышка	v_ru s̪_ru p_ru ɨ_ru ʂ_ru k_ru a_ru
+встретимся	f_ru s̪_ru t̪_ru rʲ_ru e_ru t̪_ru ɪ_ru m_ru sʲ_ru ə_ru
+всюду	f_ru sʲ_ru u_ru d̪_ru ʊ_ru
+вся	f_ru sʲ_ru a_ru
+всё	f_ru sʲ_ru ɵ_ru
+всём	f_ru sʲ_ru ɵ_ru m_ru
+вчера	f_ru tɕ_ru ɪ_ru r_ru r_ru a_ru
+вы	v_ru ɨ_ru
+выдаст	v_ru ɨ_ru d̪_ru ə_ru s̪_ru t̪_ru
+выполнить	v_ru ɨ_ru p_ru ə_ru ʎ_ru ɲ_ru ɪ_ru t̪_ru
+вырастет	v_ru ɨ_ru r_ru r_ru ə_ru sʲ_ru t̪_ru ɪ_ru t̪_ru
+высказать	v_ru ɨ_ru s̪_ru k_ru ə_ru z̪_ru ə_ru t̪_ru
+высока	v_ru ɨ_ru s̪_ru ɐ_ru k_ru a_ru
+выспался	v_ru ɨ_ru s̪_ru p_ru ə_ru ɫ_ru sʲ_ru ə_ru
+выспится	v_ru ɨ_ru s̪_ru pʲ_ru ɪ_ru t̪_ru s̪_ru ə_ru
+где	ɟ_ru dʲ_ru e_ru
+генуе	ɡ_ru e_ru n̪_ru u_ru e_ru
+глаз	ɡ_ru ɫ_ru a_ru s̪_ru
+глаза	ɡ_ru ɫ_ru a_ru z̪_ru ə_ru
+глухомани	ɡ_ru ɫ_ru ʊ_ru x_ru ɐ_ru m_ru a_ru ɲ_ru ɪ_ru
+глуши	ɡ_ru ɫ_ru ʊ_ru ʂ_ru ɨ_ru
+год	ɡ_ru o_ru t̪_ru
+года	ɡ_ru ɐ_ru d̪_ru a_ru
+годом	ɡ_ru o_ru d̪_ru ə_ru ə_ru m_ru
+голову	ɡ_ru ə_ru ɫ_ru ɐ_ru v_ru u_ru
+голоса	ɡ_ru ə_ru ɫ_ru ɐ_ru s̪_ru a_ru
+гордые	ɡ_ru ɐ_ru r_ru r_ru d̪_ru ɨ_ru j_ru e_ru
+гори	ɡ_ru ɐ_ru rʲ_ru i_ru
+горсткою	ɡ_ru o_ru r_ru s̪_ru t̪_ru k_ru o_ru u_ru
+господи	ɡ_ru o_ru s̪_ru p_ru ə_ru dʲ_ru ɪ_ru
+гости	ɡ_ru o_ru sʲ_ru t̪_ru ɪ_ru
+готов	ɡ_ru ɐ_ru t̪_ru o_ru f_ru
+готовит	ɡ_ru o_ru t̪_ru o_ru vʲ_ru i_ru t̪_ru
+грандиозные	ɡ_ru r_ru ə_ru ɲ_ru dʲ_ru ɪ_ru o_ru z̪_ru n̪_ru ɨ_ru j_ru e_ru
+гремит	ɟ_ru rʲ_ru ɪ_ru mʲ_ru i_ru t̪_ru
+грозит	ɡ_ru r_ru ɐ_ru zʲ_ru i_ru t̪_ru
+грош	ɡ_ru r_ru o_ru ʂ_ru
+грусти	ɡ_ru r_ru ʊ_ru sʲ_ru t̪_ru i_ru
+гуси	ɡ_ru u_ru sʲ_ru ɪ_ru
+да	d̪_ru a_ru
+даже	d̪_ru a_ru a_ru ʐ_ru ɨ_ru
+дальней	d̪_ru a_ru a_ru ʎ_ru ɲ_ru ɪ_ru j_ru
+дамы	d̪_ru a_ru m_ru ɨ_ru
+дана	d̪_ru a_ru n̪_ru ə_ru
+дверь	d̪_ru vʲ_ru e_ru rʲ_ru
+движется	d̪_ru vʲ_ru i_ru ʐ_ru ɨ_ru t̪_ru s̪_ru ə_ru
+двое	d̪_ru v_ru o_ru j_ru e_ru
+дворе	d̪_ru v_ru ɐ_ru rʲ_ru e_ru
+дворянский	d̪_ru v_ru ɐ_ru rʲ_ru rʲ_ru a_ru n̪_ru s̪_ru c_ru ɪ_ru j_ru
+девочка	dʲ_ru e_ru e_ru v_ru ə_ru tɕ_ru k_ru ə_ru
+действие	dʲ_ru e_ru j_ru s̪_ru t̪_ru vʲ_ru ɪ_ru j_ru e_ru
+делать	dʲ_ru e_ru ɫ_ru ə_ru t̪_ru
+делах	dʲ_ru ɪ_ru ɫ_ru a_ru x_ru
+дело	dʲ_ru e_ru ɫ_ru ə_ru
+день	dʲ_ru e_ru ɲ_ru
+деревне	dʲ_ru ɪ_ru rʲ_ru e_ru v_ru ɲ_ru e_ru
+детство	dʲ_ru e_ru t̪_ru s̪_ru t̪_ru v_ru o_ru
+деться	dʲ_ru e_ru e_ru t̪_ru s̪ː_ru ə_ru
+для	d̪_ru ʎ_ru a_ru
+днем	dʲ_ru ɲ_ru ɪ_ru m_ru
+дня	d̪_ru n̪_ru a_ru
+до	d̪_ru o_ru
+добра	d̪_ru ɐ_ru b_ru r_ru a_ru
+добрые	d̪_ru o_ru b_ru r_ru ɨ_ru j_ru e_ru
+дожечь	d̪_ru o_ru rː_ru e_ru tɕ_ru
+долгожданную	d̪_ru o_ru ɫ_ru ɡ_ru o_ru rː_ru d̪_ru a_ru a_ru n̪_ru n̪_ru u_ru u_ru
+должен	d̪_ru o_ru ɫ_ru ʐ_ru ɨ_ru n̪_ru
+должны	d̪_ru ɐ_ru ɫ_ru ʐ_ru n̪_ru ɨ_ru
+долинам	d̪_ru ɐ_ru ʎ_ru i_ru n̪_ru ə_ru m_ru
+долой	d̪_ru ɐ_ru ɫ_ru o_ru j_ru
+дом	d̪_ru o_ru m_ru
+доме	d̪_ru o_ru mʲ_ru e_ru
+домой	d̪_ru ɐ_ru m_ru o_ru j_ru
+дорога	d̪_ru ə_ru ə_ru r_ru ɐ_ru ɡ_ru a_ru
+дороги	d̪_ru o_ru r_ru ə_ru ɟ_ru ɪ_ru
+дорого	d̪_ru o_ru r_ru o_ru ɡ_ru o_ru
+дорогой	d̪_ru o_ru r_ru o_ru ɡ_ru o_ru j_ru
+дорогу	d̪_ru ɐ_ru r_ru o_ru ɡ_ru ʊ_ru
+дотла	d̪_ru ɐ_ru t̪_ru ɫ_ru a_ru
+друг	d̪_ru r_ru u_ru k_ru
+другом	d̪_ru r_ru u_ru ɡ_ru ə_ru m_ru
+думаешь	d̪_ru u_ru m_ru ə_ru j_ru ɪ_ru ʂ_ru
+думаю	d̪_ru u_ru m_ru ə_ru j_ru ʊ_ru
+дурного	d̪_ru u_ru u_ru r_ru n̪_ru ə_ru v_ru ə_ru
+душа	d̪_ru ʊ_ru ʂ_ru a_ru
+душе	d̪_ru ʊ_ru ʂ_ru ɛ_ru ɛ_ru
+его	j_ru ɪ_ru v_ru o_ru
+едем	j_ru e_ru dʲ_ru ɪ_ru m_ru
+едет	j_ru e_ru dʲ_ru ɪ_ru t̪_ru
+еду	j_ru ɪ_ru d̪_ru u_ru
+едут	j_ru e_ru d̪_ru ʊ_ru t̪_ru
+если	j_ru e_ru sʲ_ru ʎ_ru ɪ_ru
+еслиб	j_ru e_ru s̪_ru s̪_ru ɫ_ru i_ru b_ru
+есть	j_ru e_ru sʲ_ru t̪_ru
+ехать	j_ru e_ru x_ru ə_ru t̪_ru
+ею	j_ru e_ru j_ru ʊ_ru
+её	j_ru j_ru e_ru o_ru
+ж	ʐ_ru
+жалеть	ʐ_ru ɨ_ru ʎ_ru e_ru t̪_ru
+жалкий	ʐ_ru a_ru ɫ_ru c_ru ɪ_ru j_ru
+жаль	ʐ_ru a_ru ʎ_ru
+же	ʐ_ru ɨ_ru
+железная	ʐ_ru ɨ_ru ʎ_ru e_ru z̪_ru n̪_ru ə_ru ə_ru ə_ru j_ru ə_ru
+железо	ʐ_ru ɨ_ru ʎ_ru e_ru z̪_ru ə_ru
+железу	ʐ_ru ɨ_ru ʎ_ru ɪ_ru z̪_ru u_ru
+женева	ʐ_ru ɨ_ru ɲ_ru e_ru e_ru v_ru ə_ru
+жестоко	rː_ru e_ru s̪_ru t̪_ru o_ru k_ru o_ru
+жжет	ʐː_ru ɨ_ru t̪_ru
+живу	ʐ_ru ɨ_ru v_ru u_ru
+живёт	ʐ_ru ɨ_ru vʲ_ru ɵ_ru t̪_ru
+жизни	ʐ_ru ɨ_ru zʲ_ru ɲ_ru ɪ_ru
+жизнь	ʐ_ru ɨ_ru zʲ_ru ɲ_ru
+жить	ʐ_ru ɨ_ru t̪_ru
+за	z̪_ru ə_ru
+забудь	z̪_ru ɐ_ru b_ru u_ru t̪_ru
+забудьте	z̪_ru ɐ_ru b_ru u_ru t̪ː_ru e_ru
+забыть	z̪_ru ɐ_ru b_ru ɨ_ru t̪_ru
+загрустил	z̪_ru ə_ru ɡ_ru r_ru ʊ_ru sʲ_ru t̪_ru i_ru ɫ_ru
+задача	z̪_ru ɐ_ru d̪_ru a_ru tɕ_ru ə_ru
+заживём	z̪_ru ə_ru ʐ_ru ɨ_ru vʲ_ru ɵ_ru m_ru
+закон	z̪_ru ɐ_ru k_ru o_ru n̪_ru
+закрылись	z̪_ru ɐ_ru k_ru r_ru ɨ_ru ʎ_ru ɪ_ru sʲ_ru
+закрыт	z̪_ru ɐ_ru k_ru r_ru ɨ_ru t̪_ru
+замерло	z̪_ru a_ru mʲ_ru ɪ_ru r_ru ɫ_ru ɫ_ru ə_ru
+заметнее	z̪_ru ɐ_ru mʲ_ru e_ru t̪_ru ɲ_ru ɪ_ru j_ru e_ru
+замечаешь	z̪_ru ə_ru mʲ_ru ɪ_ru tɕ_ru æ_ru j_ru ɪ_ru ʂ_ru
+занять	z̪_ru ɐ_ru ɲ_ru æ_ru t̪_ru
+заре	z̪_ru ɐ_ru rʲ_ru e_ru
+затевайте	z̪_ru ə_ru t̪_ru t̪_ru ɪ_ru v_ru a_ru j_ru t̪_ru e_ru
+затем	z̪_ru ɐ_ru t̪_ru e_ru m_ru
+звучит	z̪_ru v_ru ʊ_ru tɕ_ru i_ru t̪_ru
+звёзды	z̪_ru vʲ_ru ɵ_ru z̪_ru d̪_ru ɨ_ru
+здесь	zʲ_ru dʲ_ru e_ru sʲ_ru
+зелени	zʲ_ru e_ru ʎ_ru ɪ_ru ɪ_ru ɲ_ru ɪ_ru
+земле	zʲ_ru ɪ_ru m_ru ʎ_ru e_ru
+земля	zʲ_ru ɪ_ru m_ru ʎ_ru a_ru
+земном	zʲ_ru e_ru m_ru n̪_ru ə_ru m_ru
+земных	zʲ_ru e_ru m_ru n̪_ru ɨ_ru x_ru
+зла	z̪_ru ɫ_ru a_ru
+знаешь	z̪_ru n̪_ru a_ru j_ru ɪ_ru ʂ_ru
+знай	z̪_ru n̪_ru a_ru j_ru
+знак	z̪_ru n̪_ru a_ru k_ru
+знала	z̪_ru n̪_ru a_ru ɫ_ru ə_ru ə_ru
+знали	z̪_ru n̪_ru a_ru ʎ_ru ʎ_ru ɪ_ru
+знать	z̪_ru n̪_ru a_ru t̪_ru
+значит	z̪_ru n̪_ru a_ru tɕ_ru ɪ_ru t̪_ru
+знаю	z̪_ru n̪_ru a_ru j_ru ʊ_ru
+золотой	z̪_ru o_ru ɫ_ru ɫ_ru o_ru t̪_ru o_ru j_ru
+и	i_ru
+играет	ɪ_ru ɡ_ru r_ru a_ru j_ru ɪ_ru t̪_ru
+идти	ɪ_ru t̪ː_ru i_ru
+идут	ɪ_ru d̪_ru u_ru t̪_ru
+из	ɪ_ru z̪_ru
+известно	ɪ_ru z̪_ru vʲ_ru e_ru s̪_ru n̪_ru ə_ru
+извольте	ɪ_ru z̪_ru v_ru o_ru ʎ_ru t̪_ru e_ru
+им	i_ru m_ru
+иначе	i_ru n̪_ru a_ru tɕ_ru e_ru
+иногда	ɪ_ru n̪_ru ɐ_ru ɡ_ru d̪_ru a_ru
+искоса	i_ru s̪_ru k_ru ə_ru s̪_ru ə_ru
+искрами	i_ru s̪_ru k_ru r_ru ə_ru mʲ_ru mʲ_ru ɪ_ru
+их	j_ru i_ru i_ru x_ru
+к	k_ru
+как	k_ru a_ru k_ru
+какие	k_ru ɐ_ru c_ru i_ru j_ru ɪ_ru
+какое	k_ru ɐ_ru k_ru o_ru j_ru ə_ru
+какой	k_ru ɐ_ru k_ru o_ru o_ru j_ru
+капкан	k_ru ɐ_ru p_ru k_ru a_ru n̪_ru
+каренина	k_ru ɐ_ru rʲ_ru e_ru ɲ_ru ɪ_ru n̪_ru n̪_ru ə_ru
+когда	k_ru ɐ_ru d̪_ru a_ru
+кого	k_ru ɐ_ru v_ru o_ru
+конечно	k_ru ɐ_ru ɲ_ru e_ru tɕ_ru n̪_ru ə_ru
+кони	k_ru o_ru ɲ_ru ɲ_ru ɪ_ru
+корабли	k_ru ə_ru r_ru ɐ_ru b_ru ʎ_ru i_ru
+кораблям	k_ru ə_ru r_ru ɐ_ru b_ru ʎ_ru a_ru m_ru
+королева	k_ru ə_ru r_ru ɐ_ru ʎ_ru e_ru v_ru ə_ru
+король	k_ru ɐ_ru r_ru o_ru ʎ_ru
+коротка	k_ru ə_ru r_ru ɐ_ru ɐ_ru t̪_ru k_ru a_ru
+костра	k_ru ɐ_ru ɐ_ru s̪_ru s̪_ru t̪_ru r_ru a_ru
+красавиц	k_ru r_ru ɐ_ru s̪_ru a_ru vʲ_ru ɪ_ru t̪s̪_ru
+краю	k_ru r_ru ɐ_ru j_ru u_ru
+кричи	c_ru rʲ_ru ɪ_ru tɕ_ru i_ru
+круг	k_ru r_ru u_ru k_ru
+кругу	k_ru r_ru u_ru ɡ_ru ʊ_ru
+кто	k_ru t̪_ru o_ru
+куда	k_ru ʊ_ru d̪_ru a_ru
+кудрях	k_ru ʊ_ru d̪_ru rʲ_ru a_ru x_ru
+ладно	ɫ_ru a_ru d̪_ru n̪_ru ə_ru
+легче	ʎ_ru e_ru x_ru tɕ_ru e_ru
+лед	ʎ_ru ɪ_ru t̪_ru
+леди	ʎ_ru e_ru dʲ_ru ɪ_ru
+лесов	ʎ_ru ɪ_ru s̪_ru o_ru f_ru
+летит	ʎ_ru ɪ_ru ɪ_ru t̪_ru i_ru t̪_ru
+летние	ʎ_ru e_ru t̪_ru ɲ_ru ɪ_ru j_ru e_ru
+летящим	ɫ_ru e_ru t̪_ru a_ru a_ru ɕː_ru i_ru m_ru
+лечу	ʎ_ru ɪ_ru ɪ_ru tɕ_ru u_ru
+ли	ʎ_ru i_ru
+лист	ʎ_ru i_ru s̪_ru t̪_ru
+листа	ʎ_ru ɪ_ru s̪_ru t̪_ru a_ru
+лишь	ʎ_ru i_ru ʂ_ru
+лодочки	ɫ_ru o_ru d̪_ru ə_ru tɕ_ru c_ru ɪ_ru
+лодочкой	ɫ_ru o_ru d̪_ru ə_ru tɕ_ru k_ru ə_ru j_ru
+ложь	ɫ_ru o_ru ʂ_ru
+лугах	ɫ_ru ʊ_ru ɡ_ru a_ru x_ru
+лугов	ɫ_ru ʊ_ru ɡ_ru o_ru f_ru
+лунного	ɫ_ru u_ru n̪ː_ru ə_ru v_ru ə_ru
+лучшая	ɫ_ru u_ru t̪s̪ː_ru a_ru j_ru ə_ru
+любви	ʎ_ru ʊ_ru b_ru vʲ_ru i_ru
+любовь	ʎ_ru ʊ_ru b_ru o_ru fʲ_ru
+люди	ʎ_ru ʉ_ru dʲ_ru ɪ_ru
+лёгкий	ʎ_ru ɵ_ru ç_ru c_ru ɪ_ru j_ru
+май	m_ru a_ru j_ru
+маленький	m_ru a_ru ʎ_ru ɪ_ru ɲ_ru c_ru ɪ_ru j_ru
+малыш	m_ru a_ru ɫ_ru ɨ_ru ʂ_ru
+мальчик	m_ru a_ru ɫ_ru tɕ_ru i_ru k_ru
+мгла	m_ru ɡ_ru ɫ_ru a_ru
+меня	mʲ_ru ɪ_ru ɲ_ru a_ru
+места	mʲ_ru e_ru s̪_ru t̪_ru ə_ru
+метелица	mʲ_ru ɪ_ru t̪_ru e_ru ʎ_ru ɪ_ru t̪s̪_ru ə_ru
+метель	mʲ_ru ɪ_ru t̪_ru e_ru ʎ_ru
+метельную	mʲ_ru e_ru t̪_ru e_ru ɫ_ru ɫ_ru n̪_ru u_ru u_ru u_ru
+мечта	mʲ_ru ɪ_ru tɕ_ru t̪_ru a_ru
+мечтает	mʲ_ru ɪ_ru tɕ_ru t̪_ru a_ru a_ru j_ru ɪ_ru t̪_ru
+милане	mʲ_ru ɪ_ru ɫ_ru a_ru ɲ_ru e_ru
+милая	mʲ_ru i_ru i_ru ɫ_ru ə_ru j_ru ə_ru ə_ru
+милей	mʲ_ru i_ru ʎ_ru ɪ_ru j_ru
+милый	mʲ_ru i_ru ɫ_ru ɨ_ru ɨ_ru ɨ_ru j_ru
+миновали	mʲ_ru ɪ_ru n̪_ru ɐ_ru v_ru a_ru ʎ_ru ɪ_ru
+мир	mʲ_ru i_ru r_ru
+мире	mʲ_ru i_ru rʲ_ru rʲ_ru e_ru
+мне	m_ru ɲ_ru e_ru
+много	m_ru n̪_ru o_ru ɡ_ru ə_ru
+мной	m_ru n̪_ru o_ru o_ru j_ru
+мною	m_ru n̪_ru o_ru j_ru ʊ_ru
+мог	m_ru o_ru ɡ_ru
+могла	m_ru o_ru ɡ_ru ɫ_ru a_ru
+моей	m_ru ɐ_ru j_ru e_ru j_ru
+моем	m_ru o_ru j_ru ɪ_ru m_ru
+моему	m_ru ə_ru j_ru ɪ_ru m_ru u_ru
+может	m_ru o_ru rː_ru e_ru t̪_ru
+можно	m_ru o_ru ʐ_ru n̪_ru ə_ru
+мой	m_ru o_ru j_ru
+молитва	m_ru o_ru ɫ_ru i_ru t̪_ru v_ru a_ru
+молитву	m_ru ɐ_ru ʎ_ru i_ru t̪_ru v_ru ʊ_ru
+мораль	m_ru ɐ_ru r_ru a_ru ʎ_ru
+морю	m_ru o_ru rʲ_ru rʲ_ru ʊ_ru
+москвы	m_ru ɐ_ru s̪_ru k_ru v_ru ɨ_ru
+мост	m_ru o_ru s̪_ru t̪_ru
+мосты	m_ru ɐ_ru s̪_ru t̪_ru ɨ_ru
+мою	m_ru ɐ_ru j_ru u_ru
+моя	m_ru o_ru j_ru ə_ru
+моё	m_ru o_ru o_ru
+моём	m_ru ɐ_ru j_ru ɵ_ru m_ru
+музыка	m_ru u_ru z̪_ru ɨ_ru k_ru ə_ru
+музыку	m_ru u_ru z̪_ru ɨ_ru k_ru ʊ_ru
+мы	m_ru ɨ_ru
+на	n̪_ru ə_ru
+наважденья	n̪_ru a_ru v_ru a_ru rː_ru rː_ru dʲ_ru dʲ_ru e_ru n̪_ru a_ru
+наверно	n̪_ru ɐ_ru vʲ_ru e_ru e_ru r_ru n̪_ru ə_ru
+навестили	n̪_ru ə_ru vʲ_ru ɪ_ru sʲ_ru t̪_ru i_ru ʎ_ru ʎ_ru ɪ_ru
+навсегда	n̪_ru ə_ru f_ru sʲ_ru ɪ_ru ɡ_ru d̪_ru a_ru
+над	n̪_ru ə_ru t̪_ru
+надежда	n̪_ru ɐ_ru dʲ_ru e_ru ʐ_ru d̪_ru ə_ru
+надо	n̪_ru a_ru d̪_ru ə_ru
+найти	n̪_ru ɐ_ru j_ru t̪_ru i_ru
+наклоня	n̪_ru a_ru k_ru ɫ_ru o_ru n̪_ru a_ru
+наконец	n̪_ru ə_ru k_ru ɐ_ru ɲ_ru e_ru t̪s̪_ru
+нам	n̪_ru a_ru m_ru
+нами	n̪_ru a_ru a_ru mʲ_ru mʲ_ru i_ru i_ru
+наотрез	n̪_ru ɐ_ru ɐ_ru t̪_ru rʲ_ru e_ru s̪_ru
+написал	n̪_ru ə_ru pʲ_ru ɪ_ru s̪_ru a_ru ɫ_ru
+напомню	n̪_ru ɐ_ru p_ru o_ru m_ru ɲ_ru ʊ_ru
+нарваться	n̪_ru ɐ_ru r_ru v_ru a_ru t̪_ru s̪ː_ru ə_ru
+нас	n̪_ru a_ru s̪_ru
+настал	n̪_ru ɐ_ru s̪_ru t̪_ru a_ru ɫ_ru
+настежь	n̪_ru a_ru sʲ_ru t̪_ru ɪ_ru ʂ_ru
+настоящему	n̪_ru a_ru s̪_ru t̪_ru o_ru a_ru ɕː_ru e_ru m_ru u_ru
+начата	n̪_ru a_ru tɕ_ru a_ru t̪_ru a_ru
+начиналась	n̪_ru a_ru tɕ_ru i_ru n̪_ru a_ru ɫ_ru a_ru sʲ_ru
+наш	n̪_ru a_ru ʂ_ru
+наша	n̪_ru a_ru ʂ_ru ə_ru
+нашей	n̪_ru a_ru ʂ_ru ɨ_ru j_ru
+нашлось	n̪_ru a_ru ʂ_ru ɫ_ru o_ru sʲ_ru
+не	ɲ_ru e_ru
+неба	ɲ_ru e_ru b_ru ə_ru
+небе	ɲ_ru e_ru bʲ_ru e_ru
+небес	ɲ_ru ɪ_ru bʲ_ru e_ru s̪_ru
+небо	ɲ_ru e_ru b_ru ə_ru
+небольшая	ɲ_ru ɪ_ru b_ru ɐ_ru ʎ_ru ʂ_ru a_ru j_ru ə_ru
+небом	ɲ_ru e_ru b_ru ə_ru m_ru
+нева	ɲ_ru ɪ_ru ɪ_ru v_ru a_ru
+невзгод	ɲ_ru ɪ_ru ɪ_ru v_ru z̪_ru ɡ_ru o_ru t̪_ru
+невольница	n̪_ru e_ru v_ru o_ru ɫ_ru n̪_ru i_ru t̪s̪_ru a_ru
+неволя	ɲ_ru ɪ_ru v_ru o_ru ʎ_ru ə_ru
+невы	ɲ_ru ɪ_ru v_ru ɨ_ru
+него	ɲ_ru ɪ_ru v_ru o_ru
+нежно	ɲ_ru e_ru ʐ_ru n̪_ru ə_ru
+ней	ɲ_ru e_ru j_ru
+некуда	ɲ_ru e_ru e_ru k_ru ʊ_ru d̪_ru ə_ru
+неподалёку	ɲ_ru ɪ_ru p_ru ə_ru d̪_ru d̪_ru ɐ_ru ʎ_ru ɵ_ru k_ru ʊ_ru
+непостоянна	n̪_ru e_ru p_ru o_ru s̪_ru t̪_ru o_ru a_ru n̪_ru n̪_ru a_ru
+неразлучны	ɲ_ru ɪ_ru r_ru ɐ_ru z̪_ru ɫ_ru u_ru u_ru tɕ_ru n̪_ru ɨ_ru
+несчастна	ɲ_ru ɪ_ru ɕː_ru a_ru s̪_ru n̪_ru ə_ru
+нет	ɲ_ru e_ru e_ru t̪_ru
+неторопливо	ɲ_ru ɪ_ru t̪_ru ə_ru r_ru ɐ_ru p_ru ʎ_ru i_ru v_ru ə_ru
+неё	ɲ_ru ɪ_ru j_ru ɵ_ru
+ни	ɲ_ru ɪ_ru
+нибудь	ɲ_ru ɪ_ru b_ru u_ru t̪_ru
+низко	ɲ_ru i_ru s̪_ru k_ru ə_ru
+никак	n̪_ru i_ru k_ru a_ru k_ru
+никого	n̪_ru i_ru k_ru o_ru ɡ_ru ɡ_ru o_ru
+никому	ɲ_ru ɪ_ru k_ru ɐ_ru m_ru u_ru
+никто	ɲ_ru ɪ_ru k_ru t̪_ru o_ru
+никуда	ɲ_ru ɪ_ru k_ru ʊ_ru d̪_ru a_ru
+ниспосланных	n̪_ru i_ru s̪_ru p_ru o_ru s̪_ru ɫ_ru a_ru n̪_ru n̪_ru n̪_ru ɨ_ru x_ru
+нить	ɲ_ru i_ru t̪_ru
+них	ɲ_ru i_ru x_ru
+ничего	ɲ_ru ɪ_ru tɕ_ru ɪ_ru v_ru o_ru o_ru
+но	n̪_ru o_ru
+ночь	n̪_ru o_ru tɕ_ru
+нужды	n̪_ru u_ru ʐ_ru ʐ_ru d̪_ru ɨ_ru
+о	ɐ_ru
+обернётся	o_ru bʲ_ru e_ru r_ru n̪_ru o_ru tsʲ_ru a_ru
+обещает	ɐ_ru bʲ_ru ɪ_ru ɕː_ru æ_ru j_ru j_ru ɪ_ru t̪_ru
+обиды	ɐ_ru bʲ_ru i_ru d̪_ru ɨ_ru
+облака	ɐ_ru b_ru ɫ_ru ɐ_ru ɐ_ru k_ru a_ru
+облонская	o_ru b_ru ɫ_ru o_ru n̪_ru s̪_ru k_ru k_ru a_ru a_ru
+обманет	o_ru b_ru m_ru a_ru n̪_ru e_ru t̪_ru
+обманись	ɐ_ru b_ru m_ru ɐ_ru ɲ_ru i_ru sʲ_ru
+обманы	ɐ_ru b_ru m_ru a_ru n̪_ru ɨ_ru
+обманывать	ɐ_ru b_ru m_ru m_ru a_ru n̪_ru n̪_ru ɨ_ru v_ru v_ru ə_ru t̪_ru
+обо	ɐ_ru b_ru ə_ru
+обратного	ɐ_ru b_ru b_ru r_ru a_ru t̪_ru n̪_ru ə_ru v_ru ə_ru
+обрести	ɐ_ru b_ru rʲ_ru ɪ_ru sʲ_ru t̪_ru i_ru
+общество	o_ru p_ru ɕː_ru ɪ_ru s̪_ru t̪_ru v_ru ə_ru ə_ru
+объехать	ɐ_ru b_ru j_ru e_ru e_ru e_ru x_ru ə_ru t̪_ru
+огне	o_ru ɡ_ru n̪_ru e_ru
+огня	o_ru ɡ_ru n̪_ru a_ru
+один	ɐ_ru dʲ_ru i_ru n̪_ru
+одна	ɐ_ru d̪_ru n̪_ru a_ru
+одно	o_ru d̪_ru n̪_ru o_ru
+ой	o_ru j_ru
+окно	ɐ_ru k_ru n̪_ru o_ru o_ru
+окну	ɐ_ru k_ru n̪_ru u_ru
+окнуи	o_ru k_ru n̪_ru u_ru i_ru
+он	o_ru n̪_ru
+она	ɐ_ru n̪_ru a_ru
+оно	o_ru n̪_ru o_ru o_ru
+оставляй	ɐ_ru s̪_ru t̪_ru ɐ_ru v_ru ʎ_ru æ_ru j_ru
+остановить	ɐ_ru s̪_ru t̪_ru ə_ru n̪_ru ɐ_ru vʲ_ru i_ru t̪_ru
+осуждай	ɐ_ru s̪_ru ʊ_ru ʐ_ru d̪_ru a_ru j_ru
+от	ɐ_ru t̪_ru
+отгоревшею	o_ru t̪_ru ɡ_ru o_ru rʲ_ru e_ru v_ru ʂ_ru e_ru u_ru
+отец	o_ru t̪_ru e_ru t̪s̪_ru
+отзвук	o_ru d̪_ru z̪_ru v_ru v_ru ʊ_ru k_ru
+отныне	ɐ_ru t̪_ru n̪_ru ɨ_ru ɲ_ru e_ru
+оттаяла	ɐ_ru t̪ː_ru a_ru a_ru j_ru ɪ_ru ɪ_ru ɫ_ru ə_ru
+отчего	o_ru t̪_ru tɕ_ru e_ru ɡ_ru o_ru
+очертили	ɐ_ru tɕ_ru ɪ_ru r_ru t̪_ru i_ru ʎ_ru ɪ_ru
+очнулась	ɐ_ru tɕ_ru n̪_ru u_ru ɫ_ru ə_ru sʲ_ru
+ошибись	ɐ_ru ʂ_ru ɨ_ru bʲ_ru i_ru sʲ_ru
+париж	p_ru ɐ_ru rʲ_ru i_ru i_ru ʂ_ru
+пассажиры	p_ru ə_ru s̪ː_ru ɐ_ru ʐ_ru ɨ_ru r_ru ɨ_ru
+патти	p_ru a_ru t̪_ru t̪_ru i_ru
+пеленой	pʲ_ru ɪ_ru ʎ_ru ɪ_ru n̪_ru o_ru j_ru
+пепла	pʲ_ru e_ru p_ru ɫ_ru a_ru
+первый	pʲ_ru e_ru r_ru v_ru ɨ_ru j_ru
+перегонам	pʲ_ru ɪ_ru rʲ_ru ɪ_ru ɡ_ru o_ru n̪_ru ə_ru m_ru
+перемены	pʲ_ru ɪ_ru rʲ_ru ɪ_ru mʲ_ru e_ru n̪_ru ɨ_ru
+пером	pʲ_ru ɪ_ru r_ru o_ru m_ru
+песня	pʲ_ru e_ru sʲ_ru ɲ_ru ə_ru
+петербург	pʲ_ru ɪ_ru t̪_ru ɪ_ru r_ru b_ru u_ru r_ru k_ru
+печально	pʲ_ru ɪ_ru tɕ_ru æ_ru ʎ_ru n̪_ru ə_ru
+планы	p_ru ɫ_ru a_ru n̪_ru ɨ_ru
+плен	p_ru ʎ_ru e_ru n̪_ru
+пленница	p_ru ʎ_ru e_ru ɲː_ru ɪ_ru t̪s̪_ru ə_ru
+плывут	p_ru ɫ_ru ɨ_ru v_ru u_ru t̪_ru
+плёс	p_ru ʎ_ru ɵ_ru s̪_ru
+по	p_ru ə_ru
+повернуть	p_ru ə_ru vʲ_ru ɪ_ru r_ru n̪_ru n̪_ru u_ru t̪_ru
+поворачивай	p_ru ə_ru v_ru v_ru ɐ_ru r_ru r_ru a_ru tɕ_ru ɪ_ru v_ru ə_ru j_ru
+повсюду	p_ru ɐ_ru f_ru sʲ_ru u_ru d̪_ru ʊ_ru
+повторяют	p_ru ə_ru f_ru t̪_ru ɐ_ru rʲ_ru rʲ_ru æ_ru j_ru ʊ_ru t̪_ru
+погони	p_ru ɐ_ru ɡ_ru o_ru ɲ_ru ɲ_ru ɪ_ru
+под	p_ru ə_ru t̪_ru
+подальше	p_ru ɐ_ru d̪_ru a_ru ʎ_ru ʂ_ru ɨ_ru
+подмосковные	p_ru ə_ru d̪_ru m_ru ɐ_ru s̪_ru k_ru o_ru v_ru n̪_ru ɨ_ru j_ru e_ru
+поднимет	p_ru ɐ_ru dʲ_ru ɲ_ru i_ru mʲ_ru mʲ_ru ɪ_ru t̪_ru
+подобных	p_ru ɐ_ru d̪_ru d̪_ru o_ru b_ru n̪_ru ɨ_ru x_ru
+подойдет	p_ru ə_ru d̪_ru ɐ_ru j_ru dʲ_ru ɪ_ru t̪_ru
+подольше	p_ru ɐ_ru d̪_ru o_ru ʎ_ru ʂ_ru ɨ_ru
+подоспела	p_ru ə_ru d̪_ru ɐ_ru s̪_ru pʲ_ru e_ru e_ru ɫ_ru ə_ru
+поезд	p_ru o_ru j_ru ɪ_ru s̪_ru t̪_ru
+поезда	p_ru ə_ru j_ru ɪ_ru z̪_ru d̪_ru a_ru
+пожалуйста	p_ru ɐ_ru ʐ_ru a_ru ɫ_ru ə_ru s̪_ru t̪_ru ə_ru
+пожелтевший	p_ru ə_ru ʐ_ru ɨ_ru ɫ_ru t̪_ru e_ru f_ru ʂ_ru ɨ_ru j_ru
+поживут	p_ru ə_ru ʐ_ru ɨ_ru v_ru u_ru t̪_ru
+покой	p_ru ɐ_ru k_ru o_ru j_ru
+покорю	p_ru ə_ru k_ru ɐ_ru rʲ_ru u_ru
+покоряйте	p_ru ə_ru k_ru ɐ_ru rʲ_ru æ_ru j_ru t̪_ru e_ru
+полей	p_ru ɐ_ru ʎ_ru e_ru e_ru j_ru
+получше	p_ru ɐ_ru ɫ_ru u_ru t̪s̪ː_ru ɨ_ru
+поместье	p_ru ɐ_ru mʲ_ru e_ru sʲ_ru t̪_ru j_ru e_ru
+помни	p_ru o_ru m_ru ɲ_ru ɪ_ru
+помнишь	p_ru o_ru m_ru ɲ_ru ɪ_ru ʂ_ru
+помню	p_ru o_ru m_ru ɲ_ru ɲ_ru ʊ_ru
+помраченья	p_ru o_ru m_ru r_ru a_ru a_ru tɕ_ru e_ru n̪_ru a_ru
+понимаешь	p_ru ə_ru ɲ_ru ɪ_ru m_ru a_ru j_ru ɪ_ru ʂ_ru
+понравится	p_ru ɐ_ru n̪_ru r_ru a_ru vʲ_ru vʲ_ru ɪ_ru t̪_ru s̪_ru ə_ru
+поняла	p_ru o_ru n̪_ru a_ru ɫ_ru ɫ_ru a_ru
+понять	p_ru o_ru n̪_ru n̪_ru a_ru t̪_ru
+попали	p_ru ɐ_ru p_ru a_ru ʎ_ru ɪ_ru
+поражу	p_ru ə_ru r_ru ɐ_ru ʐ_ru u_ru
+порой	p_ru ɐ_ru r_ru o_ru j_ru
+последнего	p_ru o_ru s̪_ru ɫ_ru e_ru d̪_ru n̪_ru e_ru ɡ_ru o_ru
+последний	p_ru ɐ_ru sʲ_ru ʎ_ru e_ru dʲ_ru ɲ_ru ɲ_ru ɪ_ru j_ru
+поступили	p_ru o_ru s̪_ru t̪_ru u_ru pʲ_ru i_ru ɫ_ru i_ru
+потемнело	p_ru ə_ru t̪_ru ɪ_ru m_ru ɲ_ru e_ru ɫ_ru ə_ru
+потеря	p_ru ɐ_ru t̪_ru e_ru rʲ_ru ə_ru
+потом	p_ru ɐ_ru t̪_ru o_ru m_ru
+потускневших	p_ru o_ru t̪_ru u_ru s̪_ru k_ru n̪_ru e_ru v_ru ʂ_ru i_ru x_ru
+потянется	p_ru ɐ_ru t̪_ru æ_ru ɲ_ru ɲ_ru ɪ_ru t̪_ru s̪_ru ə_ru
+походе	p_ru ɐ_ru x_ru o_ru dʲ_ru e_ru
+поэт	p_ru ɐ_ru ɛ_ru ɛ_ru t̪_ru
+прав	p_ru r_ru a_ru f_ru
+правая	p_ru r_ru ɐ_ru v_ru a_ru j_ru ə_ru
+правила	p_ru r_ru a_ru vʲ_ru ɪ_ru ɫ_ru ə_ru
+предел	p_ru rʲ_ru ɪ_ru dʲ_ru e_ru ɫ_ru
+предупреждал	p_ru rʲ_ru ɪ_ru d̪_ru ʊ_ru p_ru rʲ_ru ɪ_ru ʐ_ru d̪_ru a_ru ɫ_ru
+преодолею	p_ru rʲ_ru ɪ_ru ə_ru ə_ru d̪_ru ɐ_ru ʎ_ru e_ru j_ru ʊ_ru
+престоле	p_ru rʲ_ru ɪ_ru s̪_ru t̪_ru o_ru o_ru ʎ_ru ʎ_ru e_ru
+пригодится	p_ru rʲ_ru ɪ_ru ɡ_ru ɐ_ru dʲ_ru i_ru t̪_ru s̪ː_ru ə_ru
+придет	p_ru rʲ_ru ɪ_ru dʲ_ru ɪ_ru t̪_ru
+приказ	p_ru rʲ_ru ɪ_ru k_ru a_ru s̪_ru
+прилежно	p_ru rʲ_ru ɪ_ru ʎ_ru ʎ_ru e_ru ʐ_ru n̪_ru ə_ru
+прильнув	p_ru rʲ_ru ɪ_ru ʎ_ru n̪_ru u_ru f_ru
+присягу	p_ru rʲ_ru ɪ_ru sʲ_ru a_ru ɡ_ru ʊ_ru
+пришла	p_ru rʲ_ru ɪ_ru ʂ_ru ɫ_ru a_ru
+про	p_ru r_ru ə_ru
+пройдёт	p_ru r_ru o_ru j_ru dʲ_ru o_ru t̪_ru
+пролетели	p_ru r_ru ə_ru ʎ_ru ɪ_ru t̪_ru e_ru ʎ_ru ɪ_ru
+пропал	p_ru r_ru ɐ_ru p_ru a_ru ɫ_ru
+прости	p_ru r_ru ɐ_ru sʲ_ru t̪_ru i_ru
+простишь	p_ru r_ru o_ru s̪_ru t̪_ru i_ru ʂː_ru
+просто	p_ru r_ru o_ru s̪_ru t̪_ru ə_ru
+простор	p_ru r_ru ɐ_ru s̪_ru t̪_ru o_ru r_ru
+протяжении	p_ru r_ru ə_ru t̪_ru ɪ_ru ʐ_ru ɛ_ru ɲ_ru ɪ_ru ɪ_ru
+протяженьи	p_ru r_ru o_ru t̪_ru t̪_ru a_ru rː_ru e_ru n̪_ru n̪_ru i_ru
+прочь	p_ru r_ru o_ru tɕ_ru
+прошло	p_ru r_ru ɐ_ru ʂ_ru ɫ_ru o_ru
+прошу	p_ru r_ru ɐ_ru ʂ_ru u_ru
+прошёл	p_ru r_ru ɐ_ru ʂ_ru o_ru ɫ_ru
+прощены	p_ru r_ru o_ru ɕː_ru e_ru n̪_ru ɨ_ru
+прямо	p_ru rʲ_ru a_ru m_ru ə_ru
+птица	p_ru t̪_ru i_ru i_ru t̪s̪_ru ə_ru ə_ru
+пустота	p_ru ʊ_ru s̪_ru t̪_ru ɐ_ru t̪_ru t̪_ru a_ru
+пустую	p_ru ʊ_ru s̪_ru t̪_ru u_ru j_ru ʊ_ru
+пусть	p_ru u_ru sʲ_ru t̪_ru
+пути	p_ru ʊ_ru t̪_ru i_ru
+пылко	p_ru ɨ_ru ɫ_ru k_ru ə_ru
+пытаемся	p_ru ɨ_ru t̪_ru a_ru j_ru ɪ_ru m_ru sʲ_ru ə_ru
+равно	r_ru ɐ_ru v_ru n̪_ru o_ru
+раз	r_ru a_ru s̪_ru
+развет	r_ru a_ru z̪_ru vʲ_ru e_ru t̪_ru
+рай	r_ru a_ru j_ru
+растворилась	r_ru ə_ru s̪_ru t̪_ru v_ru ɐ_ru rʲ_ru i_ru i_ru i_ru ɫ_ru ə_ru sʲ_ru
+растопим	r_ru ɐ_ru s̪_ru t̪_ru o_ru pʲ_ru ɪ_ru m_ru
+раю	r_ru ɐ_ru j_ru u_ru
+речка	rʲ_ru e_ru tɕ_ru k_ru ə_ru
+речь	rʲ_ru e_ru tɕ_ru
+родной	r_ru ɐ_ru d̪_ru n̪_ru n̪_ru o_ru j_ru
+родном	r_ru ɐ_ru d̪_ru n̪_ru o_ru m_ru
+родовом	r_ru ə_ru d̪_ru ɐ_ru v_ru o_ru m_ru
+роли	r_ru o_ru o_ru ʎ_ru ɪ_ru
+рощ	r_ru o_ru ɕ_ru
+рубеж	r_ru ʊ_ru bʲ_ru e_ru ʂ_ru
+рук	r_ru u_ru k_ru
+рука	r_ru ʊ_ru k_ru a_ru
+руки	r_ru u_ru c_ru ɪ_ru
+рукой	r_ru ʊ_ru k_ru o_ru j_ru
+рыцарь	r_ru ɨ_ru t̪s̪_ru ə_ru rʲ_ru
+рядом	rʲ_ru a_ru d̪_ru d̪_ru ə_ru ə_ru ə_ru m_ru
+с	s̪_ru
+сад	s̪_ru a_ru t̪_ru
+саду	s̪_ru a_ru d̪_ru ʊ_ru
+сама	s̪_ru ɐ_ru m_ru m_ru a_ru
+самообманы	s̪_ru ə_ru m_ru ɐ_ru ɐ_ru b_ru m_ru a_ru n̪_ru ɨ_ru
+свет	s̪_ru vʲ_ru e_ru t̪_ru
+свети	s̪_ru vʲ_ru vʲ_ru ɪ_ru t̪_ru i_ru
+свечка	s̪_ru vʲ_ru e_ru tɕ_ru k_ru ə_ru
+свечу	s̪_ru vʲ_ru ɪ_ru tɕ_ru u_ru
+свобода	s̪_ru v_ru ɐ_ru b_ru o_ru d̪_ru ə_ru
+свободе	s̪_ru v_ru ɐ_ru b_ru o_ru dʲ_ru e_ru
+свободна	s̪_ru v_ru ɐ_ru b_ru o_ru d̪_ru n̪_ru ə_ru
+свободны	s̪_ru v_ru ɐ_ru b_ru o_ru d̪_ru n̪_ru ɨ_ru
+своем	s̪_ru v_ru ə_ru j_ru ɪ_ru m_ru
+своею	s̪_ru v_ru ɐ_ru j_ru e_ru j_ru ʊ_ru
+своим	s̪_ru v_ru ɐ_ru i_ru i_ru m_ru
+свой	s̪_ru v_ru o_ru j_ru
+свою	s̪_ru v_ru ɐ_ru j_ru j_ru u_ru
+себе	sʲ_ru ɪ_ru bʲ_ru e_ru
+себя	sʲ_ru ɪ_ru bʲ_ru bʲ_ru a_ru
+сегодня	sʲ_ru ɪ_ru v_ru o_ru dʲ_ru ɲ_ru ə_ru
+сейчас	sʲ_ru ɪ_ru tɕ_ru a_ru s̪_ru
+сердечным	sʲ_ru ɪ_ru r_ru dʲ_ru e_ru tɕ_ru n̪_ru ɨ_ru m_ru
+сердца	sʲ_ru e_ru r_ru t̪s̪ː_ru ə_ru
+сердце	sʲ_ru e_ru r_ru d̪_ru t̪s̪_ru e_ru
+серебра	sʲ_ru ɪ_ru rʲ_ru ɪ_ru b_ru r_ru a_ru
+серебристая	sʲ_ru e_ru rʲ_ru e_ru b_ru rʲ_ru rʲ_ru i_ru s̪_ru t̪_ru a_ru a_ru
+серёжа	sʲ_ru ɪ_ru rʲ_ru ɵ_ru ʐ_ru ə_ru
+серёженьке	sʲ_ru e_ru rʲ_ru rʲ_ru o_ru rː_ru e_ru n̪_ru k_ru e_ru
+сильна	sʲ_ru ɪ_ru ʎ_ru n̪_ru a_ru
+сильней	sʲ_ru ɪ_ru ʎ_ru ɲ_ru e_ru j_ru
+синему	sʲ_ru ɪ_ru ɲ_ru ɪ_ru m_ru ʊ_ru
+сияние	sʲ_ru ɪ_ru j_ru æ_ru ɲ_ru ɪ_ru j_ru e_ru
+скажет	s̪_ru k_ru a_ru a_ru ʐ_ru ɨ_ru t̪_ru
+сказал	s̪_ru k_ru ɐ_ru z̪_ru a_ru ɫ_ru
+сказали	s̪_ru k_ru ɐ_ru z̪_ru a_ru ʎ_ru ɪ_ru
+сказать	s̪_ru k_ru a_ru z̪_ru a_ru t̪_ru
+сказка	s̪_ru k_ru a_ru s̪_ru k_ru ə_ru
+скандал	s̪_ru k_ru ɐ_ru n̪_ru n̪_ru d̪_ru a_ru ɫ_ru
+скачут	s̪_ru k_ru a_ru tɕ_ru ʊ_ru t̪_ru
+склонам	s̪_ru k_ru ɫ_ru o_ru n̪_ru ə_ru m_ru
+скорее	s̪_ru k_ru ɐ_ru rʲ_ru e_ru e_ru j_ru e_ru
+скучала	s̪_ru k_ru ʊ_ru tɕ_ru a_ru ɫ_ru ə_ru
+слишком	sʲ_ru ʎ_ru i_ru ʂ_ru k_ru ə_ru m_ru
+слов	s̪_ru ɫ_ru o_ru f_ru
+словам	s̪_ru ɫ_ru ɐ_ru v_ru a_ru m_ru
+словно	s̪_ru ɫ_ru o_ru v_ru n̪_ru ə_ru
+слух	s̪_ru ɫ_ru u_ru x_ru
+слушать	s̪_ru ɫ_ru u_ru ʂ_ru ə_ru t̪_ru
+слышится	s̪_ru ɫ_ru ɨ_ru ʂ_ru ɨ_ru t̪_ru s̪_ru ə_ru
+слышно	s̪_ru ɫ_ru ɨ_ru ʂ_ru n̪_ru ə_ru
+слышны	s̪_ru ɫ_ru ɨ_ru ʂ_ru n̪_ru ɨ_ru
+слёз	sʲ_ru ʎ_ru ɵ_ru s̪_ru
+смело	s̪_ru mʲ_ru ɪ_ru ɪ_ru ɫ_ru o_ru
+смерть	s̪_ru mʲ_ru e_ru e_ru r_ru t̪_ru
+смех	s̪_ru mʲ_ru e_ru x_ru
+смешалась	s̪_ru mʲ_ru ɪ_ru ʂ_ru a_ru ɫ_ru ə_ru sʲ_ru
+смеёшься	s̪_ru mʲ_ru e_ru o_ru ʂː_ru sʲ_ru a_ru
+смотреть	s̪_ru m_ru o_ru t̪_ru rʲ_ru e_ru t̪_ru
+смотрит	s̪_ru m_ru o_ru t̪_ru rʲ_ru rʲ_ru ɪ_ru t̪_ru
+смотришь	s̪_ru m_ru o_ru t̪_ru rʲ_ru ɪ_ru ʂ_ru
+смотрят	s̪_ru m_ru o_ru t̪_ru rʲ_ru ə_ru t̪_ru
+смутный	s̪_ru m_ru u_ru t̪_ru n̪_ru ɨ_ru j_ru
+смысл	s̪_ru m_ru ɨ_ru s̪_ru ɫ_ru
+сна	s̪_ru n̪_ru a_ru
+снег	sʲ_ru ɲ_ru e_ru k_ru
+снега	sʲ_ru ɲ_ru ɲ_ru ɪ_ru ɡ_ru ɡ_ru a_ru
+снегом	sʲ_ru ɲ_ru e_ru ɡ_ru ə_ru m_ru
+снежинки	sʲ_ru ɲ_ru ɪ_ru ʐ_ru ɨ_ru n̪_ru c_ru ɪ_ru
+снова	s̪_ru n̪_ru o_ru v_ru ə_ru
+сняло	sʲ_ru ɲ_ru a_ru ɫ_ru ɫ_ru ə_ru
+со	s̪_ru ə_ru
+соблюдайте	s̪_ru ə_ru b_ru ʎ_ru ʊ_ru d̪_ru a_ru j_ru t̪_ru e_ru
+совсем	s̪_ru ɐ_ru f_ru sʲ_ru e_ru e_ru m_ru
+сожжены	s̪_ru o_ru rː_ru rː_ru e_ru n̪_ru ɨ_ru
+сожжён	s̪_ru o_ru rː_ru rː_ru o_ru n̪_ru
+сойти	s̪_ru ɐ_ru j_ru t̪_ru i_ru
+солнце	s̪_ru o_ru ɫ_ru n̪_ru t̪s̪_ru e_ru
+сон	s̪_ru o_ru n̪_ru
+спасенье	s̪_ru p_ru a_ru sʲ_ru e_ru n̪_ru e_ru
+спишь	s̪_ru pʲ_ru i_ru ʂː_ru
+сплошной	s̪_ru p_ru ɫ_ru ɐ_ru ʂ_ru n̪_ru o_ru j_ru
+сплошным	s̪_ru p_ru ɫ_ru ɐ_ru ʂ_ru n̪_ru ɨ_ru m_ru
+сплошь	s̪_ru p_ru ɫ_ru o_ru ʂ_ru
+среди	s̪_ru rʲ_ru ɪ_ru dʲ_ru i_ru
+стало	s̪_ru t̪_ru a_ru ɫ_ru ɫ_ru ɫ_ru ɫ_ru o_ru
+стеной	sʲ_ru t̪_ru ɪ_ru n̪_ru o_ru o_ru j_ru
+сторон	s̪_ru t̪_ru ɐ_ru r_ru o_ru n̪_ru
+стороне	s̪_ru t̪_ru ə_ru r_ru ɐ_ru ɲ_ru ɲ_ru e_ru
+стороной	s̪_ru t̪_ru ə_ru r_ru ɐ_ru ɐ_ru ɐ_ru n̪_ru o_ru j_ru
+страны	s̪_ru t̪_ru r_ru a_ru n̪_ru n̪_ru ɨ_ru
+страстью	s̪_ru t̪_ru r_ru a_ru s̪_ru t̪_ru u_ru
+страшный	s̪_ru t̪_ru r_ru a_ru ʂ_ru n̪_ru ɨ_ru j_ru
+стройте	s̪_ru t̪_ru r_ru o_ru j_ru t̪_ru e_ru
+суда	s̪_ru ʊ_ru d̪_ru a_ru
+суде	s̪_ru u_ru dʲ_ru e_ru
+судьба	s̪_ru ʊ_ru dʲ_ru b_ru a_ru
+судьбы	s̪_ru u_ru dʲ_ru b_ru ɨ_ru
+суждено	s̪_ru u_ru rː_ru dʲ_ru e_ru n̪_ru o_ru
+сходит	s̪_ru x_ru o_ru o_ru dʲ_ru ɪ_ru t̪_ru
+счастье	ɕː_ru æ_ru æ_ru sʲ_ru t̪_ru j_ru e_ru
+счастью	s̪_ru tɕ_ru a_ru s̪_ru t̪_ru u_ru
+считая	ɕː_ru ɪ_ru t̪_ru a_ru j_ru ə_ru
+съезд	s̪_ru j_ru e_ru s̪_ru t̪_ru
+съест	s̪_ru j_ru e_ru s̪_ru t̪_ru
+сюда	sʲ_ru ʊ_ru d̪_ru d̪_ru a_ru
+та	t̪_ru a_ru
+таит	t̪_ru ɐ_ru i_ru t̪_ru
+тайны	t̪_ru a_ru j_ru n̪_ru ɨ_ru
+так	t̪_ru a_ru k_ru
+также	t̪_ru a_ru ɡ_ru ʐ_ru ɨ_ru
+такой	t̪_ru ɐ_ru k_ru o_ru j_ru
+там	t̪_ru a_ru m_ru
+твержу	t̪_ru vʲ_ru ɪ_ru r_ru ʐ_ru u_ru
+твоей	t̪_ru v_ru ɐ_ru j_ru e_ru j_ru
+твоих	t̪_ru v_ru ɐ_ru i_ru i_ru x_ru
+твой	t̪_ru v_ru o_ru j_ru
+твоя	t̪_ru v_ru ɐ_ru j_ru j_ru a_ru
+твоё	t̪_ru v_ru o_ru o_ru
+твоём	t̪_ru v_ru o_ru o_ru o_ru m_ru
+тебе	t̪_ru ɪ_ru bʲ_ru e_ru
+тебя	t̪_ru ɪ_ru bʲ_ru a_ru
+тегілом	t̪_ru e_ru ɡ_ru ɨ_ru ɫ_ru ɫ_ru o_ru m_ru
+темна	t̪_ru ɪ_ru m_ru n̪_ru a_ru
+теперь	t̪_ru ɪ_ru pʲ_ru e_ru rʲ_ru
+теплом	t̪_ru ɪ_ru p_ru ɫ_ru o_ru m_ru
+теряет	t̪_ru ɪ_ru rʲ_ru æ_ru j_ru ɪ_ru t̪_ru
+теряю	t̪_ru ɪ_ru rʲ_ru æ_ru j_ru ʊ_ru
+течение	t̪_ru ɪ_ru tɕ_ru e_ru ɲ_ru ɲ_ru ɪ_ru j_ru e_ru
+тихие	t̪_ru ɪ_ru ç_ru i_ru j_ru e_ru
+тихий	t̪_ru i_ru ç_ru ɪ_ru j_ru
+тихо	t̪_ru i_ru x_ru ə_ru
+то	t̪_ru o_ru
+тобой	t̪_ru ɐ_ru b_ru o_ru j_ru
+тогда	t̪_ru o_ru ɡ_ru d̪_ru a_ru
+толпе	t̪_ru ɐ_ru ɫ_ru pʲ_ru e_ru
+только	t̪_ru o_ru ʎ_ru k_ru ə_ru
+тонет	t̪_ru o_ru ɲ_ru ɪ_ru t̪_ru
+тот	t̪_ru o_ru t̪_ru
+тотчас	t̪_ru o_ru t̪_ru tɕ_ru a_ru s̪_ru
+трудно	t̪_ru r_ru u_ru d̪_ru n̪_ru ə_ru
+ту	t̪_ru u_ru
+туда	t̪_ru ʊ_ru d̪_ru a_ru
+тусклого	t̪_ru u_ru s̪_ru k_ru ɫ_ru o_ru ɡ_ru o_ru
+тщетно	tɕ_ru ɕː_ru e_ru t̪_ru n̪_ru ə_ru
+ты	t̪_ru ɨ_ru ɨ_ru
+тьма	t̪_ru m_ru a_ru
+тюремному	t̪_ru ʉ_ru rʲ_ru e_ru m_ru n̪_ru ə_ru m_ru ʊ_ru
+тёмный	t̪_ru ɵ_ru m_ru n̪_ru ɨ_ru j_ru
+тёмных	t̪_ru o_ru m_ru n̪_ru ɨ_ru x_ru
+у	u_ru
+уберечься	u_ru bʲ_ru bʲ_ru e_ru e_ru rʲ_ru e_ru tɕ_ru sʲ_ru a_ru
+уверен	ʊ_ru vʲ_ru e_ru rʲ_ru ɪ_ru n̪_ru
+уверена	ʊ_ru vʲ_ru e_ru rʲ_ru ɪ_ru n̪_ru ə_ru
+увижусь	ʊ_ru vʲ_ru i_ru ʐ_ru ʊ_ru sʲ_ru
+угодно	ʊ_ru ɡ_ru o_ru d̪_ru n̪_ru ə_ru
+уж	u_ru ʂ_ru
+ужасно	ʊ_ru ʐ_ru a_ru s̪_ru n̪_ru ə_ru
+уже	ʊ_ru ʐ_ru ɛ_ru
+узник	u_ru zʲ_ru ɲ_ru ɪ_ru k_ru
+уйдите	ʊ_ru j_ru dʲ_ru i_ru t̪_ru e_ru
+уйти	ʊ_ru j_ru t̪_ru i_ru
+указ	ʊ_ru k_ru a_ru s̪_ru
+уклониться	ʊ_ru k_ru ɫ_ru ɐ_ru ɲ_ru i_ru i_ru t̪_ru s̪ː_ru ə_ru
+умным	u_ru m_ru n̪_ru ɨ_ru m_ru
+усмехнувшись	ʊ_ru s̪_ru mʲ_ru ɪ_ru x_ru n̪_ru u_ru f_ru ʂ_ru ɨ_ru sʲ_ru
+утра	u_ru t̪_ru r_ru ə_ru
+утренней	u_ru t̪_ru rʲ_ru ɪ_ru ɲː_ru ɲː_ru e_ru j_ru
+утро	u_ru t̪_ru r_ru ə_ru
+утром	u_ru t̪_ru r_ru ə_ru m_ru
+флаг	f_ru ɫ_ru a_ru k_ru
+хор	x_ru o_ru r_ru
+хотим	x_ru ɐ_ru t̪_ru i_ru m_ru
+хотите	x_ru ɐ_ru t̪_ru i_ru t̪_ru e_ru
+хоть	x_ru o_ru t̪_ru
+хочется	x_ru o_ru tɕ_ru ɪ_ru t̪_ru s̪_ru ə_ru
+хочу	x_ru ɐ_ru tɕ_ru u_ru
+храме	x_ru r_ru a_ru mʲ_ru e_ru
+храню	x_ru r_ru r_ru a_ru n̪_ru u_ru
+цветет	t̪s̪_ru vʲ_ru ɪ_ru t̪_ru ɪ_ru t̪_ru
+цветы	t̪s̪_ru vʲ_ru ɪ_ru t̪_ru ɨ_ru
+цена	t̪s̪_ru ɨ_ru n̪_ru a_ru
+часами	tɕ_ru a_ru s̪_ru a_ru mʲ_ru i_ru
+чем	tɕ_ru e_ru m_ru
+чистота	tɕ_ru ɪ_ru s̪_ru t̪_ru ɐ_ru t̪_ru a_ru
+чистотой	tɕ_ru ɪ_ru s̪_ru t̪_ru ɐ_ru t̪_ru o_ru j_ru
+что	ʂ_ru t̪_ru o_ru
+чтоб	ʂ_ru t̪_ru o_ru p_ru
+чтобы	ʂ_ru t̪_ru o_ru b_ru ɨ_ru
+чужой	tɕ_ru ʊ_ru ʐ_ru o_ru j_ru
+шорохи	ʂ_ru o_ru o_ru r_ru ə_ru ç_ru ɪ_ru
+шторм	ʂ_ru t̪_ru o_ru r_ru m_ru
+шумный	ʂ_ru u_ru m_ru n̪_ru ɨ_ru j_ru
+эта	ɛ_ru t̪_ru t̪_ru ə_ru
+эти	ɛ_ru t̪_ru ɪ_ru
+этикет	ɪ_ru t̪_ru ɪ_ru c_ru e_ru e_ru t̪_ru
+этим	ɛ_ru t̪_ru ɪ_ru m_ru
+этих	ɛ_ru t̪_ru ɪ_ru x_ru
+это	ɛ_ru t̪_ru ə_ru
+этого	ɛ_ru t̪_ru ə_ru v_ru ə_ru
+этой	ɛ_ru t̪_ru ə_ru j_ru j_ru
+этом	e_ru t̪_ru o_ru m_ru
+этот	ɛ_ru t̪_ru ə_ru t̪_ru
+я	j_ru a_ru
+яркая	j_ru a_ru r_ru k_ru a_ru a_ru
