@@ -1,0 +1,639 @@
+0	z_ja ɾ_ja
+1	i_ja tɕ_ja
+2	ɲ_ja
+a	aː_ja ɾ_ja ɯ_ja
+あ	a_ja
+い	i_ja
+う	ɯ_ja
+え	e_ja
+お	o_ja
+か	k_ja a_ja
+が	ɡ_ja a_ja
+き	c_ja i_ja
+きゃ	k_ja a_ja
+きゅ	k_ja ɯ_ja
+きょ	k_ja o_ja
+ぎ	ɟ_ja i_ja
+ぎゃ	ɡ_ja a_ja
+ぎゅ	ɡ_ja ɯ_ja
+ぎょ	ɡ_ja o_ja
+く	k_ja ɯ_ja
+ぐ	ɡ_ja ɯ_ja
+け	k_ja e_ja
+げ	ɡ_ja e_ja
+こ	k_ja o_ja
+ご	ɡ_ja o_ja
+さ	s_ja a_ja
+ざ	dz_ja a_ja
+し	ɕ_ja i_ja
+しゃ	ɕ_ja a_ja
+しゅ	ɕ_ja ɯ_ja
+しょ	ɕ_ja o_ja
+じ	dʑ_ja i_ja
+じゃ	dʑ_ja a_ja
+じゅ	dʑ_ja ɯ_ja
+じょ	dʑ_ja o_ja
+す	s_ja ɨ_ja
+ず	dz_ja ɨ_ja
+せ	s_ja e_ja
+ぜ	dz_ja e_ja
+そ	s_ja o_ja
+ぞ	z_ja o_ja
+た	t_ja a_ja
+だ	d_ja a_ja
+ち	tɕ_ja i_ja
+ちゃ	tɕ_ja a_ja
+ちゅ	tɕ_ja ɯ_ja
+ちょ	tɕ_ja o_ja
+ぢ	dʑ_ja i_ja
+っ	ʔ_ja
+つ	ts_ja ɨ̥_ja
+づ	dz_ja
+て	t_ja e_ja
+で	d_ja e_ja
+と	t_ja o_ja
+ど	d_ja o_ja
+な	n_ja a_ja
+に	ɲ_ja i_ja
+にゃ	ɲ_ja a_ja
+にゅ	ɲ_ja ɯ_ja
+にょ	ɲ_ja o_ja
+ぬ	n_ja ɯ_ja
+ね	n_ja e_ja
+の	n_ja o_ja
+は	w_ja a_ja
+ば	b_ja a_ja
+ぱ	p_ja a_ja
+ひ	ç_ja i̥_ja
+ひゃ	ç_ja a_ja
+ひゅ	ç_ja ɯ_ja
+ひょ	ç_ja o_ja
+び	bʲ_ja i_ja
+びゃ	bʲ_ja a_ja
+びゅ	bʲ_ja ɯ_ja
+びょ	bʲ_ja o_ja
+ぴ	p_ja i_ja
+ぴゃ	p_ja a_ja
+ぴゅ	p_ja ɯ_ja
+ぴょ	p_ja o_ja
+ふ	ɸ_ja ɯ_ja
+ぶ	b_ja ɯ_ja
+ぷ	p_ja ɯ_ja
+へ	e_ja
+べ	b_ja e_ja
+ぺ	p_ja e_ja
+ほ	h_ja o_ja
+ぼ	b_ja o_ja
+ぽ	p_ja o_ja
+ま	m_ja a_ja
+み	mʲ_ja i_ja
+みゃ	mʲ_ja a_ja
+みゅ	mʲ_ja ɯ_ja
+みょ	mʲ_ja o_ja
+む	m_ja ɯ_ja
+め	m_ja e_ja
+も	m_ja o_ja
+ゃ	a_ja
+や	j_ja a_ja
+ゅ	ɨ_ja
+ゆ	j_ja ɨ_ja
+ょ	o_ja
+よ	j_ja o_ja
+ら	ɾ_ja a_ja
+り	ɾʲ_ja i_ja
+りゃ	ɾʲ_ja a_ja
+りゅ	ɾʲ_ja ɯ_ja
+りょ	ɾʲ_ja o_ja
+る	ɾ_ja ɯ_ja
+れ	ɾ_ja e_ja
+ろ	ɾ_ja o_ja
+わ	w_ja a_ja
+を	o_ja
+ん	ɴ_ja
+ア	a_ja
+ィ	i_ja
+イ	i_ja
+ウ	ɯ_ja
+エ	e_ja
+オ	o_ja
+カ	k_ja a_ja
+ガ	ɡ_ja a_ja
+キ	c_ja i_ja
+ギ	ɡ_ja i_ja
+ク	k_ja ɯ_ja
+グ	ɡ_ja ɯ_ja
+ケ	k_ja e_ja
+ゲ	ɡ_ja e_ja
+コ	k_ja o_ja
+ゴ	ɡ_ja o_ja
+サ	s_ja a_ja
+ザ	z_ja a_ja
+シ	ɕ_ja i_ja
+ジ	dʑ_ja i_ja
+ス	s_ja ɨ̥_ja
+ズ	z_ja ɯ_ja
+セ	s_ja e_ja
+ゼ	dz_ja e_ja
+ソ	s_ja o_ja
+ゾ	z_ja o_ja
+タ	t_ja a_ja
+ダ	d_ja a_ja
+チ	tɕ_ja i_ja
+ヂ	dʑ_ja i_ja
+ッ	ʔ_ja
+ツ	ts_ja ɨ_ja
+ヅ	dz_ja ɯ_ja
+テ	t_ja e_ja
+デ	d_ja e_ja
+ト	t_ja o_ja
+ド	d_ja o_ja
+ナ	n_ja a_ja
+ニ	ɲ_ja i_ja
+ヌ	n_ja ɯ_ja
+ネ	n_ja e_ja
+ノ	n_ja o_ja
+ハ	h_ja a_ja
+バ	b_ja a_ja
+パ	p_ja a_ja
+ヒ	ç_ja i_ja
+ビ	bʲ_ja i_ja
+ピ	p_ja i_ja
+フ	ɸ_ja ɯ_ja
+ブ	b_ja ɯ_ja
+プ	p_ja ɯ_ja
+ヘ	h_ja e_ja
+ベ	b_ja e_ja
+ペ	p_ja e_ja
+ホ	h_ja o_ja
+ボ	b_ja o_ja
+ポ	p_ja o_ja
+マ	m_ja a_ja
+ミ	mʲ_ja i_ja
+ム	m_ja ɯ_ja
+メ	m_ja e_ja
+モ	m_ja o_ja
+ヤ	j_ja a_ja
+ユ	j_ja ɯ_ja
+ヨ	j_ja o_ja
+ラ	ɾ_ja a_ja
+リ	ɾʲ_ja i_ja
+ル	ɾ_ja ɯ_ja
+レ	ɾ_ja e_ja
+ロ	ɾ_ja o_ja
+ワ	w_ja a_ja
+ヲ	o_ja
+ン	ɴ_ja
+ー	aː_ja
+一	ç_ja i_ja t_ja o_ja
+三	s_ja ɨ_ja ɾʲ_ja iː_ja
+上	ɯ_ja e_ja
+下	ɕ_ja t_ja a_ja
+不	ɸ_ja ɯ_ja
+与	s_ja oː_ja j_ja o_ja
+世	s_ja eː_ja
+両	ɾʲ_ja oː_ja
+中	n_ja a_ja k_ja a_ja
+乗	n_ja o_ja
+乾	k_ja a_ja ɴ_ja
+事	dʑ_ja i_ja
+二	ɲ_ja i_ja
+人	ç_ja i̥_ja t_ja o_ja
+今	i_ja m_ja a_ja
+仕	ɕ_ja i_ja
+付	dz_ja ɨ_ja k_ja e_ja
+以	i_ja
+休	c_ja ɨː_ja
+会	e_ja
+伝	d_ja e_ja ɴ_ja
+伸	n_ja o_ja
+似	ɲ_ja i_ja
+低	ç_ja i_ja k_ja ɯ_ja
+体	k_ja a_ja ɾ_ja a_ja d_ja a_ja
+何	n_ja a_ja ɲ_ja i_ja
+便	bʲ_ja i_ja ɴ_ja
+傍	s_ja o_ja b_ja a_ja
+傷	c_ja i_ja z_ja ɨ_ja
+僕	b_ja o_ja k_ja ɯ_ja
+優	j_ja ɨː_ja
+元	m_ja o_ja t_ja o_ja
+充	a_ja ts_ja ɨ_ja ɕ_ja i_ja
+先	s_ja a_ja c_ja i_ja
+光	ç_ja i̥_ja k_ja a_ja ɾʲ_ja i_ja
+全	dz_ja e_ja ɴ_ja
+共	t_ja o_ja m_ja o_ja
+其	ɕ_ja i_ja
+冗	dʑ_ja oː_ja oː_ja
+冬	ɸ_ja ɯ_ja j_ja ɨ_ja
+冷	ɾ_ja eː_ja
+処	k_ja o_ja
+出	d_ja e_ja
+分	b_ja ɯ_ja ɴ_ja
+切	s_ja e_ja ts_ja ɨ_ja
+別	w_ja a_ja k_ja e_ja
+利	ɾʲ_ja i_ja
+刺	t_ja o_ja ɡ_ja e_ja
+刻	k_ja o_ja k_ja ɯ_ja
+前	m_ja a_ja e_ja
+力	ɾʲ_ja i_ja c_ja i_ja
+勇	i_ja s_ja a_ja m_ja ɯ_ja
+動	d_ja oː_ja
+包	ts_ja ɨ_ja ts_ja ɨ_ja mʲ_ja i_ja
+単	t_ja a_ja ɴ_ja
+印	dʑ_ja i_ja ɾ_ja ɯ_ja ɕ_ja i_ja
+原	h_ja a_ja ɾ_ja a_ja
+厳	ɡ_ja e_ja ɴ_ja
+去	c_ja o_ja
+友	t_ja o_ja m_ja o_ja
+取	t_ja o_ja ɾʲ_ja i_ja
+受	ɯ_ja k_ja e_ja
+口	k_ja ɯ̥_ja tɕ_ja i_ja
+古	ɸ_ja ɯ_ja ɾ_ja ɯ_ja
+叩	t_ja a_ja t_ja a_ja c_ja i_ja
+叶	k_ja a_ja n_ja a_ja
+合	a_ja
+同	d_ja oː_ja
+名	n_ja a_ja
+吐	h_ja a_ja c_ja i_ja
+向	m_ja ɯ_ja
+君	c_ja i_ja mʲ_ja i_ja
+吹	ɸ_ja ɯ_ja c_ja i_ja
+味	mʲ_ja i_ja
+呼	k_ja o_ja
+命	i_ja n_ja o_ja tɕ_ja i_ja
+咲	s_ja a_ja c_ja i_ja
+哀	a_ja i_ja
+問	t_ja o_ja i_ja
+喜	c_ja i_ja
+喧	k_ja ɴ_ja
+嘆	t_ja a_ja ɴ_ja
+嘩	k_ja
+回	k_ja a_ja i_ja
+在	dz_ja a_ja i_ja
+地	tɕ_ja
+坂	s_ja a_ja k_ja a_ja
+場	b_ja a_ja
+墜	ts_ja i_ja
+壊	k_ja i_ja
+声	k_ja o_ja e_ja
+変	h_ja e_ja ɴ_ja
+夏	n_ja a_ja ts_ja ɨ̥_ja
+夕	j_ja ɨː_ja
+外	s_ja o_ja t_ja o_ja
+夜	j_ja o_ja ɾ_ja ɯ_ja
+夢	j_ja ɨ_ja m_ja e_ja
+大	oː_ja
+失	ɯ_ja ɕ_ja i_ja n_ja a_ja
+奥	o_ja k_ja ɯ_ja
+奪	ɯ_ja b_ja a_ja
+女	o_ja mʲ_ja i_ja n_ja a_ja
+好	j_ja o_ja ɕ_ja i_ja bʲ_ja i_ja
+姿	s_ja ɨ_ja ɡ_ja a_ja t_ja a_ja
+嫌	i_ja j_ja a_ja
+嬉	ɯ_ja ɾ_ja e_ja ɕ_ja i_ja
+存	s_ja ɴ_ja
+季	c_ja i_ja
+孤	k_ja o_ja
+学	ɡ_ja a_ja k_ja ɯ_ja
+守	m_ja o_ja ɾʲ_ja i_ja
+宛	e_ja ɴ_ja
+実	dʑ_ja i_ja ts_ja s_ja a_ja c_ja
+家	i_ja e_ja
+寂	s_ja a_ja bʲ_ja i_ja
+寄	j_ja o_ja
+寒	s_ja a_ja m_ja ɯ_ja
+寝	n_ja e_ja
+小	o_ja ɕ_ja i_ja o_ja
+少	ɕ_ja oː_ja
+尽	dʑ_ja i_ja ɴ_ja
+届	t_ja o_ja d_ja o_ja k_ja e_ja
+屋	j_ja a_ja
+岩	i_ja w_ja a_ja
+崖	ɡ_ja a_ja k_ja e_ja
+巡	m_ja e_ja ɡ_ja ɯ_ja ɾ_ja ɯ_ja
+巣	s_ja
+差	s_ja a_ja
+席	s_ja e_ja c_ja i_ja
+帰	c_ja i_ja
+幕	m_ja a_ja k_ja ɯ̥_ja
+平	ç_ja i_ja ɾ_ja a_ja
+年	n_ja e_ja ɴ_ja
+幸	s_ja a_ja tɕ_ja i_ja
+幻	m_ja a_ja b_ja o_ja ɾ_ja o_ja ɕ_ja i_ja
+幼	o_ja s_ja a_ja n_ja a_ja
+広	ç_ja i_ja ɾ_ja o_ja ɕ_ja i_ja
+度	d_ja o_ja
+座	dz_ja a_ja
+弁	b_ja e_ja ɴ_ja
+式	ɕ_ja i̥_ja c_ja i_ja
+弱	j_ja o_ja w_ja a_ja
+強	ts_ja ɨ_ja j_ja o_ja
+当	t_ja oː_ja
+形	k_ja a_ja t_ja a_ja tɕ_ja i_ja
+影	k_ja a_ja ɡ_ja e_ja
+彷	h_ja ɯ_ja
+彼	k_ja a_ja ɾ_ja e_ja
+待	m_ja a_ja tɕ_ja i_ja
+後	ɡ_ja o_ja
+徨	k_ja ɯ_ja
+微	n_ja ɯ_ja ɾ_ja ɯ_ja
+心	k_ja o_ja k_ja o_ja ɾ_ja o_ja
+必	ç_ja i_ja ts_ja ɨ_ja
+忘	b_ja ɯ_ja
+応	oː_ja
+怖	k_ja o_ja w_ja a_ja
+思	o_ja m_ja o_ja
+急	c_ja ɨː_ja
+恋	k_ja o_ja i_ja
+息	i_ja c_ja i_ja
+悔	k_ja i_ja
+悪	a_ja k_ja
+悲	j_ja oː_ja
+情	dʑ_ja oː_ja oː_ja
+惑	w_ja a_ja k_ja ɯ_ja
+想	n_ja o_ja z_ja o_ja m_ja ɯ_ja
+意	i_ja
+愛	a_ja i_ja
+感	k_ja a_ja ɴ_ja
+慣	k_ja ɴ_ja
+憧	d_ja ɯ_ja
+懐	ɸ_ja ɯ_ja t_ja o_ja k_ja o_ja ɾ_ja o_ja
+戦	i_ja k_ja s_ja a_ja
+戯	a_ja z_ja a_ja ɾ_ja e_ja
+戻	m_ja o_ja d_ja o_ja
+所	ɕ_ja o_ja
+扉	t_ja o_ja bʲ_ja i_ja ɾ_ja a_ja
+手	t_ja e_ja
+打	ɯ_ja
+投	t_ja oː_ja
+抜	n_ja
+抱	k_ja a_ja k_ja a_ja e_ja
+拭	n_ja ɡ_ja ɯ_ja
+持	m_ja o_ja
+指	j_ja ɨ_ja bʲ_ja i_ja
+振	ɸ_ja ɯ_ja
+捨	ɕ_ja a_ja
+探	s_ja a_ja ɡ_ja a_ja
+掲	k_ja i_ja
+掴	k_ja k_ja
+描	b_ja ɯ_ja
+握	ɲ_ja ɡ_ja
+揺	j_ja oː_ja
+散	tɕ_ja i_ja
+数	s_ja ɨː_ja
+整	t_ja o_ja t_ja o_ja n_ja o_ja
+新	a_ja ɾ_ja a_ja
+方	ɡ_ja a_ja t_ja a_ja
+旅	t_ja a_ja bʲ_ja i_ja
+日	ç_ja i_ja
+昇	ɕ_ja oː_ja
+明	mʲ_ja oː_ja
+星	h_ja o_ja ɕ_ja i_ja
+映	eː_ja
+春	h_ja a_ja ɾ_ja ɯ_ja
+昨	s_ja a_ja k_ja ɯ_ja
+昼	ç_ja i_ja ɾ_ja ɯ_ja
+時	t_ja o_ja c_ja i_ja
+景	k_ja eː_ja
+暖	d_ja a_ja ɴ_ja
+暗	k_ja ɯ_ja ɾ_ja a_ja
+暮	k_ja ɯ_ja ɾ_ja e_ja
+曲	k_ja ɯ_ja s_ja e_ja
+最	s_ja a_ja i_ja
+月	ts_ja ɨ̥_ja c_ja i_ja
+望	n_ja o_ja z_ja o_ja mʲ_ja i_ja
+朝	a_ja s_ja a_ja
+木	c_ja i_ja
+未	ç_ja i̥_ja ts_ja ɨ_ja ʑ_ja i_ja
+本	h_ja o_ja ɴ_ja ɴ_ja
+束	t_ja a_ja b_ja a_ja
+来	c_ja i_ja
+杯	p_ja a_ja i_ja
+板	i_ja t_ja a_ja
+林	h_ja a_ja j_ja a_ja ɕ_ja i_ja
+果	k_ja a_ja
+枯	k_ja k_ja
+染	s_ja o_ja m_ja e_ja
+根	n_ja e_ja
+検	k_ja e_ja n_ja dz_ja a_ja c_ja i_ja
+楽	ɾ_ja a_ja k_ja ɯ_ja
+橋	c_ja oː_ja
+次	ts_ja ɨ_ja ɟ_ja i_ja
+欲	j_ja o_ja k_ja ɯ̥_ja
+歌	ɯ_ja t_ja a_ja
+止	t_ja m_ja
+此	ç_ja i_ja ɾ_ja o_ja
+歩	ɸ_ja ɯ_ja
+歪	ç_ja i_ja z_ja ɨ_ja mʲ_ja i_ja
+死	ɕ_ja i_ja
+残	n_ja o_ja k_ja o_ja
+母	h_ja a_ja h_ja a_ja
+気	c_ja i̥_ja
+水	mʲ_ja i_ja z_ja ɨ_ja
+永	eː_ja eː_ja
+求	m_ja o_ja t_ja o_ja
+汽	k_ja
+波	n_ja a_ja mʲ_ja i_ja
+泣	n_ja a_ja c_ja i_ja
+流	ɾʲ_ja ɨː_ja
+浮	ɸ_ja
+海	ɯ_ja mʲ_ja i_ja
+消	ɕ_ja oː_ja j_ja a_ja
+涙	n_ja a_ja mʲ_ja i_ja d_ja a_ja
+淋	s_ja o_ja s_ja o_ja ɟ_ja i_ja
+淡	t_ja a_ja ɴ_ja
+添	s_ja s_ja o_ja e_ja
+渦	k_ja a_ja
+満	m_ja a_ja ɴ_ja
+溶	j_ja ɯ_ja
+漠	b_ja a_ja k_ja ɯ_ja
+濡	n_ja
+灯	t_ja oː_ja
+点	t_ja e_ja ɴ_ja
+無	m_ja ɯ_ja
+焦	a_ja s_ja
+焼	j_ja a_ja c_ja i_ja
+照	t_ja e_ja ɾ_ja ɯ_ja
+熱	a_ja ts_ja ɨ_ja
+父	t_ja oː_ja
+片	k_ja a_ja t_ja a_ja
+物	m_ja o_ja n_ja o_ja
+狐	c_ja i_ja ts_ja ɨ_ja n_ja e_ja
+独	d_ja o_ja k_ja ɯ_ja
+現	ɯ_ja ts_ja ɨ_ja ts_ja ɨ_ja
+球	c_ja ɨː_ja
+生	c_ja i_ja
+由	j_ja ɨː_ja
+町	m_ja a_ja tɕ_ja i_ja
+界	k_ja a_ja i_ja
+畑	h_ja a_ja t_ja a_ja k_ja e_ja
+番	b_ja a_ja ɴ_ja
+疲	ç_ja ç_ja
+痛	i_ja t_ja a_ja
+登	n_ja o_ja b_ja o_ja ɾ_ja ɯ_ja
+白	ɕ_ja i_ja ɾ_ja o_ja
+皆	mʲ_ja i_ja n_ja a_ja
+目	m_ja e_ja
+直	n_ja a_ja o_ja
+盾	t_ja a_ja t_ja e_ja
+真	m_ja a_ja
+眠	n_ja e_ja m_ja ɯ_ja
+眺	n_ja a_ja ɡ_ja a_ja m_ja ɯ_ja
+着	c_ja i_ja
+知	tɕ_ja i_ja
+砂	s_ja ɨ_ja n_ja a_ja
+砕	s_ja i_ja
+確	k_ja a_ja k_ja ɯ_ja
+神	k_ja a_ja mʲ_ja i_ja
+私	w_ja a_ja t_ja a_ja ɕ_ja i_ja
+秋	a_ja c_ja i_ja
+移	i_ja
+程	h_ja o_ja d_ja o_ja
+穂	h_ja o_ja n_ja o_ja k_ja a_ja
+空	k_ja a_ja ɾ_ja a_ja
+突	ts_ja
+窓	m_ja a_ja d_ja o_ja
+立	ɾʲ_ja i_ja ts_ja ɨ_ja
+端	h_ja a_ja ɕ_ja
+笑	w_ja a_ja ɾ_ja a_ja i_ja
+筋	s_ja ɨ_ja ʑ_ja i_ja
+答	t_ja oː_ja
+節	s_ja e_ja ts_ja ɨ_ja
+簡	k_ja a_ja ɾ_ja a_ja
+精	s_ja eː_ja
+約	j_ja a_ja k_ja ɯ̥_ja
+素	s_ja ɨ_ja
+終	o_ja w_ja a_ja ɾʲ_ja i_ja
+絶	dz_ja e_ja ts_ja ɨ_ja
+続	dz_ja o_ja k_ja ɯ_ja
+綺	c_ja i_ja
+緒	ɕ_ja o_ja
+線	s_ja e_ja ɴ_ja
+締	ɕ_ja m_ja
+緩	j_ja ɨ_ja ɾ_ja ɯ_ja
+繰	k_ja
+罪	dz_ja a_ja i_ja
+美	bʲ_ja i_ja
+羽	h_ja a_ja
+翼	ts_ja ɨ_ja b_ja a_ja s_ja a_ja
+者	ɕ_ja a_ja
+耳	mʲ_ja i_ja mʲ_ja i_ja
+聞	b_ja ɴ_ja
+背	s_ja eː_ja
+胸	m_ja ɯ_ja n_ja e_ja
+腕	ɯ_ja d_ja e_ja
+臓	dz_ja oː_ja
+自	mʲ_ja i_ja z_ja ɨ_ja
+舞	m_ja a_ja i_ja
+船	ɸ_ja ɯ_ja n_ja e_ja
+色	i_ja ɾ_ja o_ja
+花	h_ja a_ja n_ja a_ja
+草	k_ja ɯ_ja s_ja a_ja
+落	t_ja a_ja k_ja a_ja o_ja tɕ_ja i_ja
+葉	h_ja a_ja
+蒼	a_ja o_ja
+薄	ɯ_ja s_ja ɨ̥_ja
+蘇	s_ja o_ja
+虫	m_ja ɯ_ja ɕ_ja i_ja
+蛇	h_ja e_ja bʲ_ja i_ja
+行	j_ja ɨ_ja c_ja
+街	m_ja a_ja tɕ_ja i_ja
+要	j_ja oː_ja
+見	mʲ_ja i_ja
+覚	s_ja a_ja t_ja o_ja ɾ_ja ɯ_ja
+解	k_ja a_ja i_ja
+触	ɕ_ja o_ja k_ja ɯ_ja
+言	ɡ_ja e_ja ɴ_ja
+計	k_ja eː_ja eː_ja
+託	t_ja a_ja k_ja ɯ_ja
+許	c_ja o_ja
+詩	ɕ_ja
+話	h_ja a_ja n_ja a_ja ɕ_ja i_ja
+誓	s_ja eː_ja
+誰	d_ja a_ja ɾ_ja e_ja
+談	d_ja a_ja ɴ_ja
+謡	j_ja oː_ja
+議	ɟ_ja i_ja
+貴	t_ja a_ja k_ja a_ja
+赤	a_ja k_ja a_ja
+走	h_ja a_ja ɕ_ja i_ja
+足	a_ja ɕ_ja i_ja
+跡	a_ja t_ja o_ja
+路	dʑ_ja i_ja
+踊	j_ja oː_ja oː_ja
+車	ɕ_ja a_ja
+転	ɯ_ja t_ja a_ja t_ja e_ja
+輝	k_ja oː_ja
+辺	h_ja o_ja t_ja o_ja ɾʲ_ja i_ja
+込	k_ja m_ja
+迎	m_ja k_ja i_ja
+近	tɕ_ja i_ja k_ja a_ja
+返	h_ja e_ja ɴ_ja
+迫	s_ja e_ja m_ja a_ja
+迷	m_ja eː_ja
+追	o_ja
+送	o_ja k_ja ɯ_ja
+逃	t_ja ɯ_ja
+途	t_ja o_ja
+逢	a_ja i_ja
+進	ɕ_ja i_ja ɴ_ja
+遊	j_ja ɨː_ja
+運	ɯ_ja ɴ_ja
+道	d_ja oː_ja
+達	t_ja a_ja tɕ_ja i_ja
+遠	t_ja oː_ja
+遥	ɯ_ja ɾ_ja ɯ_ja ɾ_ja a_ja
+選	s_ja e_ja ɴ_ja
+邪	j_ja o_ja k_ja o_ja ɕ_ja i_ja m_ja a_ja
+部	b_ja e_ja
+郵	j_ja ɯ_ja
+酷	k_ja o_ja k_ja ɯ_ja
+重	o_ja m_ja o_ja
+野	n_ja o_ja
+針	h_ja a_ja ɾʲ_ja i_ja
+銀	ɟ_ja i_ja ɴ_ja
+鏡	k_ja a_ja ɡ_ja a_ja mʲ_ja i_ja
+長	n_ja a_ja ɡ_ja a_ja
+閉	ɸ_ja ɯ_ja k_ja ɯ_ja o_ja
+開	k_ja a_ja i_ja
+間	k_ja a_ja ɴ_ja
+闇	j_ja a_ja mʲ_ja i_ja
+降	o_ja
+限	c_ja i_ja ɾʲ_ja i_ja
+陰	k_ja a_ja ɡ_ja e_ja
+陽	j_ja oː_ja
+隠	i_ja ɴ_ja
+隣	t_ja o_ja n_ja a_ja ɾʲ_ja i_ja
+離	h_ja a_ja n_ja a_ja
+雨	a_ja m_ja e_ja
+雪	j_ja ɨ_ja c_ja i_ja
+雲	k_ja ɯ_ja m_ja o_ja
+震	ɕ_ja i_ja ɴ_ja
+霞	k_ja a_ja s_ja ɨ_ja mʲ_ja i_ja
+青	a_ja o_ja
+静	ɕ_ja i_ja z_ja ɨ_ja
+非	ç_ja i_ja
+音	o_ja t_ja o_ja
+頃	ɡ_ja o_ja ɾ_ja o_ja
+預	a_ja z_ja ɨ_ja k_ja a_ja
+頬	h_ja o_ja h_ja o_ja
+顔	k_ja a_ja o_ja
+願	ɡ_ja a_ja ɴ_ja
+風	k_ja a_ja z_ja e_ja
+飛	t_ja o_ja b_ja ɯ_ja
+飾	k_ja a_ja z_ja a_ja
+香	k_ja a_ja
+馬	ɯ_ja m_ja a_ja
+駆	k_ja a_ja k_ja e_ja ɾ_ja ɯ_ja
+騙	k_ja t_ja
+驚	o_ja d_ja ɾ_ja ɾ_ja k_ja
+高	t_ja a_ja k_ja a_ja
+髪	k_ja a_ja mʲ_ja i_ja
+鮮	s_ja e_ja ɴ_ja
+鳥	t_ja o_ja ɾʲ_ja i_ja
+鶏	ɲ_ja i_ja w_ja a_ja t_ja o_ja ɾʲ_ja i_ja
+鹿	k_ja a_ja
+麗	ɾ_ja eː_ja
+麦	m_ja ɯ_ja ɟ_ja i_ja
+黒	k_ja ɯ_ja ɾ_ja o_ja
+鼻	h_ja a_ja n_ja a_ja
+龍	ɾʲ_ja ɨː_ja

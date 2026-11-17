@@ -92,7 +92,7 @@ class MMSAligner:
                 if rom_clean:
                     valid_words.append((w_idx, w, rom_clean))
 
-        # 4. Perform alignment
+        # 4. Perform alignment using Meta MMS emission
         word_spans = []
         if valid_words:
             tokens = self._tokenizer([item[2] for item in valid_words])
@@ -110,6 +110,30 @@ class MMSAligner:
                         })
             except Exception as e:
                 print(f"[Warning] MMS Aligner token alignment warning: {e}. Falling back to even distribution.")
+
+        # VAD-guided Intelligent Span Extension
+        # MMS emissions locate vowel/consonant acoustic centers (often 20-50ms spikes).
+        # We extend each word to cover its full sustained singing duration up to the next word or end of voice.
+        if word_spans:
+            try:
+                import librosa
+                import numpy as np
+                rms = librosa.feature.rms(y=audio_np if audio_np.ndim == 1 else audio_np.mean(axis=0), hop_length=256)[0]
+                times = librosa.times_like(rms, sr=sr, hop_length=256)
+                vad_mask = rms > (np.max(rms) * 0.08)
+                vad_times = times[vad_mask]
+                vad_start = float(vad_times[0]) if len(vad_times) else 0.0
+                vad_end = float(vad_times[-1]) if len(vad_times) else total_dur
+
+                for i in range(len(word_spans)):
+                    cur = word_spans[i]
+                    if i + 1 < len(word_spans):
+                        next_s = word_spans[i + 1]["start"]
+                        cur["end"] = max(cur["end"], next_s)
+                    else:
+                        cur["end"] = max(cur["end"], min(total_dur, vad_end))
+            except Exception as e:
+                pass
 
         # If no words could be aligned, fallback to uniform span
         if not word_spans and len(words_list) > 0:
@@ -168,13 +192,14 @@ class MMSAligner:
             last_end = w_end
 
         # Trailing silence
-        if total_dur > last_end + 0.03:
+        if total_dur > last_end + 0.005:
             constructed_intervals.append({
                 "ph": "<SP>",
                 "start": round(last_end, 4),
                 "end": round(total_dur, 4),
                 "dur": max(round(total_dur - last_end, 4), 0.02)
             })
+            last_end = total_dur
 
         # If phonemes list had specific boundaries or was empty, ensure safety
         if not constructed_intervals:
@@ -186,14 +211,33 @@ class MMSAligner:
             })
 
         # 6. Generate Praat TextGrid
-        tg = textgrid.TextGrid(minTime=0.0, maxTime=round(total_dur, 4))
-        word_tier = textgrid.IntervalTier(name="words", minTime=0.0, maxTime=round(total_dur, 4))
+        max_time = round(total_dur, 4)
+        tg = textgrid.TextGrid(minTime=0.0, maxTime=max_time)
+        word_tier = textgrid.IntervalTier(name="words", minTime=0.0, maxTime=max_time)
+        
+        # Add word intervals and fill gaps with silence
+        cur_w_t = 0.0
         for w_info in word_spans:
-            word_tier.add(w_info["start"], w_info["end"], str(w_info["word"]))
+            w_s = round(w_info["start"], 4)
+            w_e = round(w_info["end"], 4)
+            if w_s > cur_w_t + 0.005:
+                word_tier.add(cur_w_t, w_s, "")
+            word_tier.add(w_s, w_e, str(w_info["word"]))
+            cur_w_t = w_e
+        if cur_w_t < max_time - 0.005:
+            word_tier.add(cur_w_t, max_time, "")
 
-        phone_tier = textgrid.IntervalTier(name="phones", minTime=0.0, maxTime=round(total_dur, 4))
+        phone_tier = textgrid.IntervalTier(name="phones", minTime=0.0, maxTime=max_time)
+        cur_p_t = 0.0
         for itv in constructed_intervals:
-            phone_tier.add(itv["start"], itv["end"], str(itv["ph"]))
+            p_s = round(itv["start"], 4)
+            p_e = round(itv["end"], 4)
+            if p_s > cur_p_t + 0.005:
+                phone_tier.add(cur_p_t, p_s, "<SP>")
+            phone_tier.add(p_s, p_e, str(itv["ph"]))
+            cur_p_t = p_e
+        if cur_p_t < max_time - 0.005:
+            phone_tier.add(cur_p_t, max_time, "<SP>")
 
         tg.tiers.append(word_tier)
         tg.tiers.append(phone_tier)

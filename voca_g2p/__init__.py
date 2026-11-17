@@ -7,13 +7,18 @@ Automatically detects lyric language or accepts explicit language codes (ru, zh,
 import re
 from typing import List, Tuple
 from .ru_g2p import RussianG2P, RU_TO_STARS, ru_phone_to_stars
+from .ja_g2p import JapaneseG2P, JA_TO_STARS_CHINESE, ja_phone_to_stars
 
 
 def detect_language(text: str) -> str:
     """
     Detects language based on character distribution.
-    Returns: 'zh', 'ru', or 'en'.
+    Returns: 'ja', 'zh', 'ru', or 'en'.
     """
+    kana_count = len(re.findall(r'[\u3040-\u309f\u30a0-\u30ff]', text))
+    if kana_count > 0:
+        return 'ja'
+
     cjk_count = len(re.findall(r'[\u4e00-\u9fff]', text))
     cyrillic_count = len(re.findall(r'[а-яА-ЯёЁ]', text))
     latin_count = len(re.findall(r'[a-zA-Z]', text))
@@ -96,7 +101,11 @@ def parse_lyrics(text: str,
     else:
         target_lang = lang.lower().strip()
 
-    if target_lang == "ru":
+    if target_lang in ("ja", "jp"):
+        mode = "sofa_ja" if "sofa" in g2p_mode else ("stars_chinese" if g2p_mode == "opencpop" else "sofa_ja")
+        phonemes, words, ph2words = JapaneseG2P.text_to_phonemes(text, mode=mode)
+        return phonemes, words, ph2words, "ja"
+    elif target_lang == "ru":
         phonemes, words, ph2words = RussianG2P.text_to_phonemes(text, mode=g2p_mode)
         return phonemes, words, ph2words, "ru"
     elif target_lang == "zh":
@@ -104,7 +113,10 @@ def parse_lyrics(text: str,
         return phonemes, words, ph2words, "zh"
     else:
         # Fallback based on alphabet
-        if any(c in 'абвгдеёжзийклмнопрстуфхцчшщъыьэюя' for c in text.lower()):
+        if re.search(r'[\u3040-\u309f\u30a0-\u30ff]', text):
+            phonemes, words, ph2words = JapaneseG2P.text_to_phonemes(text)
+            return phonemes, words, ph2words, "ja"
+        elif any(c in 'абвгдеёжзийклмнопрстуфхцчшщъыьэюя' for c in text.lower()):
             phonemes, words, ph2words = RussianG2P.text_to_phonemes(text, mode=g2p_mode)
             return phonemes, words, ph2words, "ru"
         phonemes, words, ph2words = parse_chinese_lyrics(text, dictionary_path)

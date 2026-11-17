@@ -1,0 +1,32 @@
+{
+  "total_samples": 2,
+  "successful_samples": 2,
+  "failed_samples": 0,
+  "samples_with_warnings": 1,
+  "total_phones_detected": 11,
+  "total_collapsed_phones": 0,
+  "average_voiced_ratio": 0.482,
+  "details": {
+    "_xか": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.274,
+      "median_pitch_hz": 309.8,
+      "has_midi": false
+    },
+    "_あいうえお": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.69,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    }
+  },
+  "quality_score_percent": 92.5
+}

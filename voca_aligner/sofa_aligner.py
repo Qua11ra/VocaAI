@@ -40,8 +40,9 @@ class SOFAAligner:
         target_lab = os.path.join(seg_dir, f"{base_name}.lab")
 
         shutil.copy(wav_path, target_wav)
+        sofa_phones = ["SP" if p in ("<SP>", "<AP>", "SP", "AP") else p for p in phonemes]
         with open(target_lab, "w", encoding="utf-8") as f:
-            f.write(" ".join(phonemes))
+            f.write(" ".join(sofa_phones))
 
         ckpt = ckpt_path or self.default_ckpt
         cmd = [

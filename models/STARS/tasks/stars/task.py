@@ -1022,13 +1022,16 @@ class StarsTask(BaseTask):
         return None
 
     def validate_note(self, note_bd_pred, note_bd_gt, note_pred, note_gt):
-        note_itv_gt = boundary2Interval(note_bd_gt.data.cpu().numpy()) * hparams['hop_size'] / hparams['audio_sample_rate']
-        note_itv_pred = boundary2Interval(note_bd_pred.data.cpu().numpy()) * hparams['hop_size'] / hparams['audio_sample_rate']
-        note_gt = midi_to_hz(note_gt.data.cpu().numpy())
-        note_pred = midi_to_hz(note_pred.data.cpu().numpy())
-        note_gt, note_itv_gt = validate_pitch_and_itv(note_gt, note_itv_gt)
-        note_pred, note_itv_pred = validate_pitch_and_itv(note_pred, note_itv_pred)
         try:
+            note_itv_gt = boundary2Interval(note_bd_gt.data.cpu().numpy()) * hparams['hop_size'] / hparams['audio_sample_rate']
+            note_itv_pred = boundary2Interval(note_bd_pred.data.cpu().numpy()) * hparams['hop_size'] / hparams['audio_sample_rate']
+            note_gt = midi_to_hz(note_gt.data.cpu().numpy())
+            note_pred = midi_to_hz(note_pred.data.cpu().numpy())
+            min_len_gt = min(len(note_gt), len(note_itv_gt))
+            note_gt, note_itv_gt = validate_pitch_and_itv(note_gt[:min_len_gt], note_itv_gt[:min_len_gt])
+            min_len_pred = min(len(note_pred), len(note_itv_pred))
+            note_pred, note_itv_pred = validate_pitch_and_itv(note_pred[:min_len_pred], note_itv_pred[:min_len_pred])
+
             note_onset_p, note_onset_r, note_onset_f = mir_eval.transcription.onset_precision_recall_f1(
                 note_itv_gt, note_itv_pred, onset_tolerance=0.05, strict=False, beta=1.0)
             note_offset_p, note_offset_r, note_offset_f = mir_eval.transcription.offset_precision_recall_f1(

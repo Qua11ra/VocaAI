@@ -80,6 +80,30 @@ class VocaAIPipeline:
             phset = self.stars_phset or os.path.join(STARS_DIR, "chinese_phone_set.json")
             return ckpt, cfg, phset, False
 
+        # If Japanese language, check for native Japanese STARS model
+        if lang in ("ja", "jp"):
+            ja_ckpt_dir = os.path.join(STARS_DIR, "checkpoints", "stars_japanese")
+            best_ckpt = os.path.join(ja_ckpt_dir, "model_ckpt_best.pt")
+            if os.path.exists(best_ckpt):
+                ja_ckpt = best_ckpt
+            else:
+                step_ckpts = [
+                    os.path.join(ja_ckpt_dir, f)
+                    for f in os.listdir(ja_ckpt_dir)
+                    if f.startswith("model_ckpt_steps_") and f.endswith(".ckpt")
+                ] if os.path.exists(ja_ckpt_dir) else []
+                if step_ckpts:
+                    step_ckpts.sort(key=lambda x: int(os.path.splitext(os.path.basename(x))[0].split("_")[-1]))
+                    ja_ckpt = step_ckpts[-1]
+                else:
+                    ja_ckpt = None
+
+            if ja_ckpt and os.path.exists(ja_ckpt):
+                ja_cfg = os.path.join(STARS_DIR, "configs", "stars_japanese.yaml")
+                ja_phset = os.path.join(STARS_DIR, "data", "processed", "japanese", "phone_set.json")
+                if os.path.exists(ja_cfg) and os.path.exists(ja_phset):
+                    return ja_ckpt, ja_cfg, ja_phset, True
+
         # If Russian language, check for native Russian STARS model
         if lang == "ru":
             ru_ckpt_dir = os.path.join(STARS_DIR, "checkpoints", "stars_russian")
@@ -185,12 +209,15 @@ class VocaAIPipeline:
         ph_names = [itv["ph"] for itv in intervals]
 
         # Resolve active STARS resources
-        active_stars_ckpt, active_stars_config, active_stars_phset, is_native_ru = self.resolve_stars_resources(lang)
-        model_type = "Native Russian" if is_native_ru else "Cross-Lingual Chinese"
+        active_stars_ckpt, active_stars_config, active_stars_phset, is_native_lang = self.resolve_stars_resources(lang)
+        if is_native_lang:
+            model_type = "Native Japanese" if lang in ("ja", "jp") else "Native Russian"
+        else:
+            model_type = "Cross-Lingual Chinese"
         print(f"      Using STARS model: {os.path.basename(active_stars_ckpt)} ({model_type})")
 
-        # Map phonemes: if native Russian, keep SOFA Russian phone names directly
-        if is_native_ru:
+        # Map phonemes: if native lang (Russian/Japanese), keep phone names directly
+        if is_native_lang:
             stars_ph_names = []
             for p in ph_names:
                 if p in ("SP", "<SP>"):
@@ -199,6 +226,8 @@ class VocaAIPipeline:
                     stars_ph_names.append("<AP>")
                 else:
                     stars_ph_names.append(p)
+        elif lang in ("ja", "jp"):
+            stars_ph_names = [ja_phone_to_stars(p) for p in ph_names]
         elif lang == "ru":
             stars_ph_names = [ru_phone_to_stars(p) for p in ph_names]
         else:
@@ -295,7 +324,15 @@ class VocaAIPipeline:
         chosen_sofa_ckpt = sofa_ckpt or self.sofa_ckpt
         chosen_sofa_dict = self.sofa_dict
         if chosen_sofa_ckpt is None:
-            if target_lang == "ru":
+            if target_lang in ("ja", "jp"):
+                jp_ckpt = os.path.join(SOFA_DIR, "ckpt", "v1.0.0_japanese_singing.ckpt")
+                if not os.path.exists(jp_ckpt):
+                    jp_ckpt = os.path.join(SOFA_DIR, "ckpt", "japanese_singing.ckpt")
+                if os.path.exists(jp_ckpt):
+                    chosen_sofa_ckpt = jp_ckpt
+                else:
+                    chosen_sofa_ckpt = os.path.join(SOFA_DIR, "ckpt", "v1.0.0_mandarin_singing.ckpt")
+            elif target_lang == "ru":
                 ru_ckpt = os.path.join(SOFA_DIR, "ckpt", "v1.0.0_russian_singing.ckpt")
                 if not os.path.exists(ru_ckpt):
                     ru_ckpt = os.path.join(SOFA_DIR, "ckpt", "russian_singing.ckpt")
@@ -307,13 +344,20 @@ class VocaAIPipeline:
                 chosen_sofa_ckpt = os.path.join(SOFA_DIR, "ckpt", "v1.0.0_mandarin_singing.ckpt")
 
         if chosen_sofa_dict is None:
-            if target_lang == "ru":
+            if target_lang in ("ja", "jp"):
+                chosen_sofa_dict = os.path.join(SOFA_DIR, "dictionary", "japanese_singing.txt")
+            elif target_lang == "ru":
                 chosen_sofa_dict = os.path.join(SOFA_DIR, "dictionary", "russian_singing.txt")
             else:
                 chosen_sofa_dict = os.path.join(SOFA_DIR, "dictionary", "opencpop-extension.txt")
 
         # Determine G2P mode
-        g2p_mode = "sofa_ru" if "russian" in os.path.basename(chosen_sofa_ckpt).lower() else "opencpop"
+        if "japanese" in os.path.basename(chosen_sofa_ckpt).lower() or target_lang in ("ja", "jp"):
+            g2p_mode = "sofa_ja"
+        elif "russian" in os.path.basename(chosen_sofa_ckpt).lower() or target_lang == "ru":
+            g2p_mode = "sofa_ru"
+        else:
+            g2p_mode = "opencpop"
 
         print(f"\n[1/4] Parsing lyrics and phonemes...")
         if lyrics_file:
@@ -458,8 +502,8 @@ def main():
     parser.add_argument("--audio", "-a", type=str, required=True, help="Path to input audio .wav file")
     parser.add_argument("--lyrics", "-l", type=str, required=True, help="Path to .txt file containing song lyrics")
     parser.add_argument("--output", "-o", type=str, default="output", help="Output directory")
-    parser.add_argument("--lang", type=str, default="auto", choices=["auto", "ru", "zh", "en"],
-                        help="Language: 'auto' (default), 'ru' (Russian), 'zh' (Chinese), 'en' (English)")
+    parser.add_argument("--lang", type=str, default="auto", choices=["auto", "ru", "zh", "ja", "en"],
+                        help="Language: 'auto' (default), 'ru' (Russian), 'zh' (Chinese), 'ja' (Japanese), 'en' (English)")
     parser.add_argument("--aligner", type=str, default="sofa", choices=["sofa", "mms"],
                         help="Forced aligner: 'sofa' (singing acoustic model, default) or 'mms' (universal multilingual fallback)")
     parser.add_argument("--pitch", "-p", type=str, default="fcpe", choices=["fcpe", "rmvpe"],
