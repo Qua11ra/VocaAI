@@ -1,11 +1,11 @@
 {
-  "total_samples": 2,
-  "successful_samples": 2,
-  "failed_samples": 0,
-  "samples_with_warnings": 1,
-  "total_phones_detected": 11,
+  "total_samples": 371,
+  "successful_samples": 370,
+  "failed_samples": 1,
+  "samples_with_warnings": 22,
+  "total_phones_detected": 3245,
   "total_collapsed_phones": 0,
-  "average_voiced_ratio": 0.482,
+  "average_voiced_ratio": 0.764,
   "details": {
     "_xか": {
       "status": "OK",
@@ -18,6 +18,130 @@
       "median_pitch_hz": 309.8,
       "has_midi": false
     },
+    "_xけ": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.341,
+      "median_pitch_hz": 309.7,
+      "has_midi": false
+    },
+    "_xこ": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.352,
+      "median_pitch_hz": 309.7,
+      "has_midi": false
+    },
+    "_xた": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.325,
+      "median_pitch_hz": 309.8,
+      "has_midi": false
+    },
+    "_xて": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.341,
+      "median_pitch_hz": 309.7,
+      "has_midi": false
+    },
+    "_xと": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.331,
+      "median_pitch_hz": 309.8,
+      "has_midi": false
+    },
+    "_あ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.906,
+      "median_pitch_hz": 276.3,
+      "has_midi": true
+    },
+    "_あ2": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.613,
+      "median_pitch_hz": 288.8,
+      "has_midi": false
+    },
+    "_あb": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.829,
+      "median_pitch_hz": 275.1,
+      "has_midi": true
+    },
+    "_あ↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.487,
+      "median_pitch_hz": 410.5,
+      "has_midi": false
+    },
+    "_あ↓": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.514,
+      "median_pitch_hz": 198.1,
+      "has_midi": false
+    },
+    "_ああいあう↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.939,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_ああいあうえあ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.876,
+      "median_pitch_hz": 283.4,
+      "has_midi": true
+    },
     "_あいうえお": {
       "status": "OK",
       "issues": [],
@@ -26,7 +150,3251 @@
       "voiced_ratio": 0.69,
       "median_pitch_hz": 293.2,
       "has_midi": true
+    },
+    "_あいぇてぃおてぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.669,
+      "median_pitch_hz": 296.3,
+      "has_midi": true
+    },
+    "_あうぇおぁうぉおぁ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.717,
+      "median_pitch_hz": 295.8,
+      "has_midi": true
+    },
+    "_あうおくか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.747,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_あえかけさ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.724,
+      "median_pitch_hz": 292.1,
+      "has_midi": true
+    },
+    "_あおぁてゅおぁうぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.716,
+      "median_pitch_hz": 293.6,
+      "has_midi": true
+    },
+    "_あおかこさ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.674,
+      "median_pitch_hz": 293.8,
+      "has_midi": true
+    },
+    "_あかさたな": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.638,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_あがざだば": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.722,
+      "median_pitch_hz": 291.4,
+      "has_midi": true
+    },
+    "_あきくけこ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.625,
+      "median_pitch_hz": 294.6,
+      "has_midi": true
+    },
+    "_あぎぐげご": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.74,
+      "median_pitch_hz": 294.3,
+      "has_midi": true
+    },
+    "_あくこすさ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.69,
+      "median_pitch_hz": 294.0,
+      "has_midi": true
+    },
+    "_あぐごずざ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.683,
+      "median_pitch_hz": 292.6,
+      "has_midi": true
+    },
+    "_あげざぜだ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.723,
+      "median_pitch_hz": 289.5,
+      "has_midi": true
+    },
+    "_あござぞだ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.691,
+      "median_pitch_hz": 290.2,
+      "has_midi": true
+    },
+    "_あしすせそ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.601,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_あじずぜぞ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.718,
+      "median_pitch_hz": 293.5,
+      "has_midi": true
+    },
+    "_あすそつた": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.718,
+      "median_pitch_hz": 294.0,
+      "has_midi": true
+    },
+    "_あずぃえずぃか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.644,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_あずぞぶば": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.72,
+      "median_pitch_hz": 292.1,
+      "has_midi": true
+    },
+    "_あせたてな": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.71,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_あそたとな": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.72,
+      "median_pitch_hz": 295.0,
+      "has_midi": true
+    },
+    "_あちつてと": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.66,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_あつとぬな": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.758,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_あてぃてぃてぅてぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.63,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_あてぅてぅおてぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.672,
+      "median_pitch_hz": 297.2,
+      "has_midi": true
+    },
+    "_あでぃすぃでゅでぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.687,
+      "median_pitch_hz": 296.8,
+      "has_midi": true
+    },
+    "_あでぅでぅえでぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 299.0,
+      "has_midi": true
+    },
+    "_あでぅでぅでぇでぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.942,
+      "median_pitch_hz": 297.7,
+      "has_midi": true
+    },
+    "_あでばべぱ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.737,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_あでゅとぅえでゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.676,
+      "median_pitch_hz": 295.4,
+      "has_midi": true
+    },
+    "_あどぅえどぅか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.644,
+      "median_pitch_hz": 298.2,
+      "has_midi": true
+    },
+    "_あどばぼぱ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.682,
+      "median_pitch_hz": 293.7,
+      "has_midi": true
+    },
+    "_あにぬねの": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.703,
+      "median_pitch_hz": 294.6,
+      "has_midi": true
+    },
+    "_あぬのふは": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.715,
+      "median_pitch_hz": 294.9,
+      "has_midi": true
+    },
+    "_あねはへま": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.742,
+      "median_pitch_hz": 292.4,
+      "has_midi": true
+    },
+    "_あのはほま": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.772,
+      "median_pitch_hz": 292.2,
+      "has_midi": true
+    },
+    "_あはまやら": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.66,
+      "median_pitch_hz": 295.2,
+      "has_midi": true
+    },
+    "_あぱよらも": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.898,
+      "median_pitch_hz": 297.8,
+      "has_midi": true
+    },
+    "_あぱんあ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.935,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_あぱんあん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.824,
+      "median_pitch_hz": 290.5,
+      "has_midi": true
+    },
+    "_あひふへほ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.72,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_あびぶべぼ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.71,
+      "median_pitch_hz": 295.2,
+      "has_midi": true
+    },
+    "_あふほむま": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.737,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_あぶぼぷぱ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.714,
+      "median_pitch_hz": 291.7,
+      "has_midi": true
+    },
+    "_あぺぺぎぼ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.739,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_あぽぴぴぺ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.692,
+      "median_pitch_hz": 293.3,
+      "has_midi": true
+    },
+    "_あみむめも": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.804,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_あむもゆや": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.749,
+      "median_pitch_hz": 292.1,
+      "has_midi": true
+    },
+    "_あめやれわ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.752,
+      "median_pitch_hz": 291.5,
+      "has_midi": true
+    },
+    "_あもやよら": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.715,
+      "median_pitch_hz": 292.3,
+      "has_midi": true
+    },
+    "_あゆよるら": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.816,
+      "median_pitch_hz": 293.8,
+      "has_midi": true
+    },
+    "_ありるれろ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.716,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_あるろあん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.788,
+      "median_pitch_hz": 292.0,
+      "has_midi": true
+    },
+    "_あろわをお": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.68,
+      "median_pitch_hz": 293.0,
+      "has_midi": true
+    },
+    "_あわおをあ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.733,
+      "median_pitch_hz": 290.6,
+      "has_midi": true
+    },
+    "_あカクカキ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.914,
+      "median_pitch_hz": 297.1,
+      "has_midi": true
+    },
+    "_あカクカキ（鼻濁音）": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.674,
+      "median_pitch_hz": 297.9,
+      "has_midi": true
+    },
+    "_あケカコカ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.625,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_い": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 276.8,
+      "has_midi": true
+    },
+    "_い2": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.687,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_いb": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.813,
+      "median_pitch_hz": 276.9,
+      "has_midi": true
+    },
+    "_い↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.47,
+      "median_pitch_hz": 408.2,
+      "has_midi": false
+    },
+    "_い↓": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.669,
+      "median_pitch_hz": 202.4,
+      "has_midi": false
+    },
+    "_いいうあえいえ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.922,
+      "median_pitch_hz": 280.4,
+      "has_midi": true
+    },
+    "_いいぇいぇてぅいぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.691,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_いいおあえ↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.89,
+      "median_pitch_hz": 439.2,
+      "has_midi": false
+    },
+    "_いぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.87,
+      "median_pitch_hz": 276.0,
+      "has_midi": true
+    },
+    "_いぇいいいぇや↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.912,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_いえきけし": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.662,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_いおきこし": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.632,
+      "median_pitch_hz": 293.0,
+      "has_midi": true
+    },
+    "_いきぇきゅきょきぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.635,
+      "median_pitch_hz": 295.0,
+      "has_midi": true
+    },
+    "_いきしちに": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.712,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_いきゃきゅきぇきゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.601,
+      "median_pitch_hz": 298.1,
+      "has_midi": true
+    },
+    "_いきゅきゃきょきゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.637,
+      "median_pitch_hz": 295.2,
+      "has_midi": true
+    },
+    "_いきょきゃきぇきょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.617,
+      "median_pitch_hz": 292.6,
+      "has_midi": true
+    },
+    "_いぎぇぎゅぎょぎぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.695,
+      "median_pitch_hz": 297.0,
+      "has_midi": true
+    },
+    "_いぎじでぃび": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.755,
+      "median_pitch_hz": 292.6,
+      "has_midi": true
+    },
+    "_いぎゃぎゅぎぇぎゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.729,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_いぎゅぎゃぎょぎゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.713,
+      "median_pitch_hz": 294.6,
+      "has_midi": true
+    },
+    "_いぎょぎゃぎぇぎょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.657,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_いげじごじ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.715,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_いしぇしゅしょしぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.574,
+      "median_pitch_hz": 295.8,
+      "has_midi": true
+    },
+    "_いしゃしゅしぇしゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.562,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_いしゅしゃしょしゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.584,
+      "median_pitch_hz": 295.5,
+      "has_midi": true
+    },
+    "_いしょしゃしぇしょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.574,
+      "median_pitch_hz": 296.1,
+      "has_midi": true
+    },
+    "_いじぇじゅじょじぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.652,
+      "median_pitch_hz": 293.3,
+      "has_midi": true
+    },
+    "_いじゃじゅじぇじゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.633,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_いじゅじゃじょじゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.677,
+      "median_pitch_hz": 291.9,
+      "has_midi": true
+    },
+    "_いじょじゃじぇじょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.66,
+      "median_pitch_hz": 296.6,
+      "has_midi": true
+    },
+    "_いせちてに": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.676,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_いぜどでび": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.797,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_いそちとに": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.69,
+      "median_pitch_hz": 295.6,
+      "has_midi": true
+    },
+    "_いぞびべぴ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.767,
+      "median_pitch_hz": 292.2,
+      "has_midi": true
+    },
+    "_いだぷだあ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.731,
+      "median_pitch_hz": 292.8,
+      "has_midi": true
+    },
+    "_いちぇちゅちょちぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.582,
+      "median_pitch_hz": 296.1,
+      "has_midi": true
+    },
+    "_いちゃちゅちぇちゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.599,
+      "median_pitch_hz": 295.4,
+      "has_midi": true
+    },
+    "_いちゅちゃちょちゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.618,
+      "median_pitch_hz": 296.1,
+      "has_midi": true
+    },
+    "_いちょちゃちぇちょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.585,
+      "median_pitch_hz": 295.7,
+      "has_midi": true
+    },
+    "_いでがぴど": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.79,
+      "median_pitch_hz": 293.0,
+      "has_midi": true
+    },
+    "_いにぇにゅにょにぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.681,
+      "median_pitch_hz": 295.1,
+      "has_midi": true
+    },
+    "_いにゃにゅにぇにゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.667,
+      "median_pitch_hz": 297.7,
+      "has_midi": true
+    },
+    "_いにゅにゃにょにゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.657,
+      "median_pitch_hz": 299.8,
+      "has_midi": true
+    },
+    "_いにょにゃにぇにょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.682,
+      "median_pitch_hz": 298.6,
+      "has_midi": true
+    },
+    "_いねひへみ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.771,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_いのひほみ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.731,
+      "median_pitch_hz": 293.8,
+      "has_midi": true
+    },
+    "_いひぇひゅひょひぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.61,
+      "median_pitch_hz": 297.8,
+      "has_midi": true
+    },
+    "_いひみりん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.701,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_いひゃひゅひぇひゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.595,
+      "median_pitch_hz": 295.2,
+      "has_midi": true
+    },
+    "_いひゅひゃひょひゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.617,
+      "median_pitch_hz": 296.4,
+      "has_midi": true
+    },
+    "_いひょひゃひぇひょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.606,
+      "median_pitch_hz": 293.7,
+      "has_midi": true
+    },
+    "_いびぇびゅびょびぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.663,
+      "median_pitch_hz": 294.9,
+      "has_midi": true
+    },
+    "_いびゃびゅびぇびゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.679,
+      "median_pitch_hz": 297.3,
+      "has_midi": true
+    },
+    "_いびゅびゃびょびゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.679,
+      "median_pitch_hz": 294.3,
+      "has_midi": true
+    },
+    "_いびょびゃびぇびょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.659,
+      "median_pitch_hz": 294.7,
+      "has_midi": true
+    },
+    "_いぴぇぴゅぴょぴぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.626,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_いぴゃぴゅぴぇぴゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.607,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_いぴゅぴゃぴょぴゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.615,
+      "median_pitch_hz": 295.1,
+      "has_midi": true
+    },
+    "_いぴょぴゃぴぇぴょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.622,
+      "median_pitch_hz": 295.6,
+      "has_midi": true
+    },
+    "_いぷぷぽぽ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.701,
+      "median_pitch_hz": 293.8,
+      "has_midi": true
+    },
+    "_いみぇみゅみょみぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.688,
+      "median_pitch_hz": 296.2,
+      "has_midi": true
+    },
+    "_いみゃみゅみぇみゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.695,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_いみゅみゃみょみゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.689,
+      "median_pitch_hz": 295.6,
+      "has_midi": true
+    },
+    "_いみょみゃみぇみょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 296.5,
+      "has_midi": true
+    },
+    "_いめりれえ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.699,
+      "median_pitch_hz": 292.1,
+      "has_midi": true
+    },
+    "_いもりろお": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.724,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_いやいわい": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.764,
+      "median_pitch_hz": 292.6,
+      "has_midi": true
+    },
+    "_いゆんえん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.772,
+      "median_pitch_hz": 291.3,
+      "has_midi": true
+    },
+    "_いよいゆいぇ↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.898,
+      "median_pitch_hz": 439.7,
+      "has_midi": false
+    },
+    "_いりぇりゅりょりぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.691,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_いりゃりゅりぇりゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.664,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_いりゅりゃりょりゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.684,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_いりょりゃりぇりょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.674,
+      "median_pitch_hz": 292.4,
+      "has_midi": true
+    },
+    "_う": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.905,
+      "median_pitch_hz": 278.7,
+      "has_midi": true
+    },
+    "_う2": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.643,
+      "median_pitch_hz": 294.8,
+      "has_midi": true
+    },
+    "_うb": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.85,
+      "median_pitch_hz": 277.0,
+      "has_midi": true
+    },
+    "_う↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.448,
+      "median_pitch_hz": 415.6,
+      "has_midi": true
+    },
+    "_う↓": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.56,
+      "median_pitch_hz": 201.2,
+      "has_midi": false
+    },
+    "_うあうわう": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.749,
+      "median_pitch_hz": 294.0,
+      "has_midi": true
+    },
+    "_うぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.882,
+      "median_pitch_hz": 274.6,
+      "has_midi": true
+    },
+    "_うぃうぉうぃううぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.877,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_ういうおえ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.877,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_ううあおい↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.91,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_うういおあおい": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.815,
+      "median_pitch_hz": 287.7,
+      "has_midi": true
+    },
+    "_ううわうぉわ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_うぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.901,
+      "median_pitch_hz": 277.1,
+      "has_midi": true
+    },
+    "_うぇうぃうぃうぇわ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.906,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_うぉ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.908,
+      "median_pitch_hz": 276.6,
+      "has_midi": true
+    },
+    "_うぉうぇううぉうぉ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.875,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_うがうぺえ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.753,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_うくすつぬ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.66,
+      "median_pitch_hz": 293.5,
+      "has_midi": true
+    },
+    "_うぐずどぅぶ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 292.5,
+      "has_midi": true
+    },
+    "_うつぁつぃつぇつぁ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.581,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_うつぃつぁつぉつぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.626,
+      "median_pitch_hz": 294.9,
+      "has_midi": true
+    },
+    "_うつぇつぃつぉつぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.602,
+      "median_pitch_hz": 299.3,
+      "has_midi": true
+    },
+    "_うつぉつぁつぇつぉ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.618,
+      "median_pitch_hz": 298.2,
+      "has_midi": true
+    },
+    "_うてゅうぇてゅうぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.711,
+      "median_pitch_hz": 294.8,
+      "has_midi": true
+    },
+    "_うどぎぽが": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.786,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_うふぁふぃふぇふぁ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.615,
+      "median_pitch_hz": 298.3,
+      "has_midi": true
+    },
+    "_うふぃふぁふぉふぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.626,
+      "median_pitch_hz": 296.5,
+      "has_midi": true
+    },
+    "_うふぇふぃふぉふぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.59,
+      "median_pitch_hz": 298.5,
+      "has_midi": true
+    },
+    "_うふぉふぁふぇふぉ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.6,
+      "median_pitch_hz": 296.9,
+      "has_midi": true
+    },
+    "_うふむゆる": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.654,
+      "median_pitch_hz": 294.8,
+      "has_midi": true
+    },
+    "_うクケクキ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.642,
+      "median_pitch_hz": 296.3,
+      "has_midi": true
+    },
+    "_うヴぁヴぃヴぇヴぁ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.656,
+      "median_pitch_hz": 293.8,
+      "has_midi": true
+    },
+    "_うヴぃヴぁヴぉヴぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.682,
+      "median_pitch_hz": 294.8,
+      "has_midi": true
+    },
+    "_うヴぇヴぃヴぉヴぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.65,
+      "median_pitch_hz": 295.5,
+      "has_midi": true
+    },
+    "_うヴぉヴぁヴぇヴぉ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.697,
+      "median_pitch_hz": 298.1,
+      "has_midi": true
+    },
+    "_え": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.9,
+      "median_pitch_hz": 275.9,
+      "has_midi": true
+    },
+    "_え2": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.603,
+      "median_pitch_hz": 291.8,
+      "has_midi": false
+    },
+    "_えb": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.832,
+      "median_pitch_hz": 277.1,
+      "has_midi": true
+    },
+    "_え↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.475,
+      "median_pitch_hz": 404.8,
+      "has_midi": false
+    },
+    "_え↓": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.566,
+      "median_pitch_hz": 202.1,
+      "has_midi": false
+    },
+    "_えいよいを": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.713,
+      "median_pitch_hz": 292.5,
+      "has_midi": true
+    },
+    "_えうぇうぉうぇうぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.694,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_ええいえう↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ええうおえおお": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.902,
+      "median_pitch_hz": 285.1,
+      "has_midi": true
+    },
+    "_えけせてね": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.669,
+      "median_pitch_hz": 296.0,
+      "has_midi": true
+    },
+    "_えげぜでべ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.702,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_えすぃどぅおすぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.63,
+      "median_pitch_hz": 295.7,
+      "has_midi": true
+    },
+    "_えとぅおとぅか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.638,
+      "median_pitch_hz": 295.4,
+      "has_midi": true
+    },
+    "_えへめれん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.825,
+      "median_pitch_hz": 293.6,
+      "has_midi": true
+    },
+    "_えゆえあお": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.742,
+      "median_pitch_hz": 294.6,
+      "has_midi": true
+    },
+    "_えようをん": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.813,
+      "median_pitch_hz": 291.8,
+      "has_midi": true
+    },
+    "_えらえをえ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.724,
+      "median_pitch_hz": 291.2,
+      "has_midi": true
+    },
+    "_えんおんん↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.946,
+      "median_pitch_hz": 440.2,
+      "has_midi": false
+    },
+    "_えケコケキ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.651,
+      "median_pitch_hz": 295.4,
+      "has_midi": true
+    },
+    "_お": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 277.5,
+      "has_midi": true
+    },
+    "_お2": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.647,
+      "median_pitch_hz": 295.0,
+      "has_midi": false
+    },
+    "_おb": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.832,
+      "median_pitch_hz": 281.2,
+      "has_midi": true
+    },
+    "_お↑": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.495,
+      "median_pitch_hz": 393.2,
+      "has_midi": false
+    },
+    "_お↓": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 204.2,
+      "has_midi": false
+    },
+    "_おぁ": {
+      "status": "OK",
+      "issues": [
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.982,
+      "median_pitch_hz": 315.3,
+      "has_midi": false
+    },
+    "_おいぇでぃでぃでぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.682,
+      "median_pitch_hz": 295.9,
+      "has_midi": true
+    },
+    "_おうぉてゅうぉうぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 8,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.673,
+      "median_pitch_hz": 295.0,
+      "has_midi": true
+    },
+    "_おうんあんんう": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 9,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.901,
+      "median_pitch_hz": 279.6,
+      "has_midi": true
+    },
+    "_おえういあ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.722,
+      "median_pitch_hz": 292.7,
+      "has_midi": true
+    },
+    "_おおうえあ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 7,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.923,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_おぐでぽぱ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.737,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_おけくきか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.637,
+      "median_pitch_hz": 290.3,
+      "has_midi": true
+    },
+    "_おげぐぎが": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.734,
+      "median_pitch_hz": 293.2,
+      "has_midi": true
+    },
+    "_おこそとの": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.676,
+      "median_pitch_hz": 293.4,
+      "has_midi": true
+    },
+    "_おごぞどぼ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 294.3,
+      "has_midi": true
+    },
+    "_おずぃあとぅか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.676,
+      "median_pitch_hz": 296.8,
+      "has_midi": true
+    },
+    "_おせすしさ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.592,
+      "median_pitch_hz": 291.5,
+      "has_midi": true
+    },
+    "_おぜずじざ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.732,
+      "median_pitch_hz": 290.4,
+      "has_midi": true
+    },
+    "_おてつちた": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.669,
+      "median_pitch_hz": 290.7,
+      "has_midi": true
+    },
+    "_おでぃずぃとぅすぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.655,
+      "median_pitch_hz": 297.1,
+      "has_midi": true
+    },
+    "_おでぅずぃうでゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.708,
+      "median_pitch_hz": 296.7,
+      "has_midi": true
+    },
+    "_おでゅどぅあすぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.655,
+      "median_pitch_hz": 294.4,
+      "has_midi": true
+    },
+    "_おどぅあぱか": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.646,
+      "median_pitch_hz": 297.5,
+      "has_midi": true
+    },
+    "_おねぬにな": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.692,
+      "median_pitch_hz": 291.7,
+      "has_midi": true
+    },
+    "_おへふひは": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.617,
+      "median_pitch_hz": 293.9,
+      "has_midi": true
+    },
+    "_おべぶびば": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.747,
+      "median_pitch_hz": 292.4,
+      "has_midi": true
+    },
+    "_おぺぷぴぱ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.683,
+      "median_pitch_hz": 293.1,
+      "has_midi": true
+    },
+    "_おほもよろ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.693,
+      "median_pitch_hz": 293.3,
+      "has_midi": true
+    },
+    "_おめむみま": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.696,
+      "median_pitch_hz": 294.5,
+      "has_midi": true
+    },
+    "_おれるりら": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.689,
+      "median_pitch_hz": 292.3,
+      "has_midi": true
+    },
+    "_おコクコキ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.638,
+      "median_pitch_hz": 296.3,
+      "has_midi": true
+    },
+    "_か": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.807,
+      "median_pitch_hz": 299.8,
+      "has_midi": true
+    },
+    "_かかきかく↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.845,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_が": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.879,
+      "median_pitch_hz": 275.0,
+      "has_midi": true
+    },
+    "_ががぎがぐ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.942,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_き": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.848,
+      "median_pitch_hz": 277.3,
+      "has_midi": true
+    },
+    "_きぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.857,
+      "median_pitch_hz": 279.2,
+      "has_midi": true
+    },
+    "_きぇきききぇきゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.838,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ききょききゅきぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.848,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_きこきくけ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.836,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_きゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.897,
+      "median_pitch_hz": 278.8,
+      "has_midi": true
+    },
+    "_きゃきゃききゃきゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.884,
+      "median_pitch_hz": 440.4,
+      "has_midi": true
+    },
+    "_きゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.881,
+      "median_pitch_hz": 279.4,
+      "has_midi": true
+    },
+    "_きゅきゅきゃきょきゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.863,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_きょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.899,
+      "median_pitch_hz": 277.6,
+      "has_midi": true
+    },
+    "_きょきぇきゅきょきょ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.842,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ぎ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.848,
+      "median_pitch_hz": 275.4,
+      "has_midi": true
+    },
+    "_ぎぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.899,
+      "median_pitch_hz": 276.3,
+      "has_midi": true
+    },
+    "_ぎぇぎぎぎぇぎゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.89,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_ぎぎょぎぎゅぎぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.905,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_ぎごぎぐげ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.886,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_ぎゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.921,
+      "median_pitch_hz": 274.5,
+      "has_midi": true
+    },
+    "_ぎゃぎゃぎぎゃぎゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.914,
+      "median_pitch_hz": 439.2,
+      "has_midi": true
+    },
+    "_ぎゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.885,
+      "median_pitch_hz": 279.6,
+      "has_midi": true
+    },
+    "_ぎゅぎゅぎゃぎょぎゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 439.2,
+      "has_midi": true
+    },
+    "_ぎょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.914,
+      "median_pitch_hz": 276.6,
+      "has_midi": true
+    },
+    "_ぎょぎぇぎゅぎょぎょ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.935,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_く": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.865,
+      "median_pitch_hz": 282.2,
+      "has_midi": true
+    },
+    "_くぁくぁくぃくぁく↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 439.2,
+      "has_midi": true
+    },
+    "_くぃくぉくぃくくぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.82,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_くぇくぃくぃくぇくぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.868,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_くぉくぇくくぉくぉ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.839,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_くくかこか↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.857,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_くくくぁくぉくぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.881,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_ぐ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.899,
+      "median_pitch_hz": 278.3,
+      "has_midi": true
+    },
+    "_ぐぁぐぁぐぃぐぁぐ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.907,
+      "median_pitch_hz": 439.3,
+      "has_midi": true
+    },
+    "_ぐぃぐぉぐぃぐぐぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ぐぇぐぃぐぃぐぇぐぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.901,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_ぐぉぐぇぐぐぉぐぉ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.889,
+      "median_pitch_hz": 439.1,
+      "has_midi": true
+    },
+    "_ぐぐがごが↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.917,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ぐぐぐぁぐぉぐぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 439.2,
+      "has_midi": true
+    },
+    "_け": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.893,
+      "median_pitch_hz": 276.4,
+      "has_midi": true
+    },
+    "_けききけか↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.855,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_げ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.898,
+      "median_pitch_hz": 274.7,
+      "has_midi": true
+    },
+    "_げぎぎげが↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.9,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_こ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.86,
+      "median_pitch_hz": 274.4,
+      "has_midi": true
+    },
+    "_こけくここ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.874,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ご": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.887,
+      "median_pitch_hz": 279.4,
+      "has_midi": true
+    },
+    "_ごげぐごご↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.923,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_さ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.842,
+      "median_pitch_hz": 274.2,
+      "has_midi": true
+    },
+    "_ささすぃさす↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.841,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_ざ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.849,
+      "median_pitch_hz": 278.4,
+      "has_midi": true
+    },
+    "_ざざずぃざず↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.939,
+      "median_pitch_hz": 439.3,
+      "has_midi": true
+    },
+    "_し": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.752,
+      "median_pitch_hz": 278.0,
+      "has_midi": true
+    },
+    "_しぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.818,
+      "median_pitch_hz": 276.1,
+      "has_midi": true
+    },
+    "_しぇしししぇしゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.782,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_ししょししゅしぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.782,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_しゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.81,
+      "median_pitch_hz": 276.2,
+      "has_midi": true
+    },
+    "_しゃしゃししゃしゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.849,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_しゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.836,
+      "median_pitch_hz": 277.7,
+      "has_midi": true
+    },
+    "_しゅしゅしゃしょしゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.784,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_しょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.86,
+      "median_pitch_hz": 276.0,
+      "has_midi": true
+    },
+    "_しょしぇしゅしょしょ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.793,
+      "median_pitch_hz": 439.9,
+      "has_midi": true
+    },
+    "_じ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.784,
+      "median_pitch_hz": 277.9,
+      "has_midi": true
+    },
+    "_じぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.863,
+      "median_pitch_hz": 274.9,
+      "has_midi": true
+    },
+    "_じぇじじじぇじゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_じじょじじゅじぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.928,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_じゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.894,
+      "median_pitch_hz": 277.2,
+      "has_midi": true
+    },
+    "_じゃじゃじじゃじゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.907,
+      "median_pitch_hz": 439.9,
+      "has_midi": true
+    },
+    "_じゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.852,
+      "median_pitch_hz": 277.0,
+      "has_midi": true
+    },
+    "_じゅじゅじゃじょじゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.914,
+      "median_pitch_hz": 439.2,
+      "has_midi": true
+    },
+    "_じょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.864,
+      "median_pitch_hz": 277.6,
+      "has_midi": true
+    },
+    "_じょじぇじゅじょじょ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.921,
+      "median_pitch_hz": 439.0,
+      "has_midi": true
+    },
+    "_す": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.798,
+      "median_pitch_hz": 282.6,
+      "has_midi": true
+    },
+    "_すぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.855,
+      "median_pitch_hz": 274.7,
+      "has_midi": true
+    },
+    "_すぃそすぃすせ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.821,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_すすさそさ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.819,
+      "median_pitch_hz": 439.9,
+      "has_midi": true
+    },
+    "_ず": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.855,
+      "median_pitch_hz": 275.4,
+      "has_midi": true
+    },
+    "_ずぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.92,
+      "median_pitch_hz": 280.0,
+      "has_midi": true
+    },
+    "_ずぃぞずぃずぜ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.889,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_ずずざぞざ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.917,
+      "median_pitch_hz": 439.3,
+      "has_midi": true
+    },
+    "_せ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.84,
+      "median_pitch_hz": 274.9,
+      "has_midi": true
+    },
+    "_せすぃすぃせさ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.816,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_ぜ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.771,
+      "median_pitch_hz": 277.2,
+      "has_midi": true
+    },
+    "_ぜずぃずぃぜざ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.905,
+      "median_pitch_hz": 439.3,
+      "has_midi": true
+    },
+    "_そ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.846,
+      "median_pitch_hz": 275.1,
+      "has_midi": true
+    },
+    "_そせすそそ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.815,
+      "median_pitch_hz": 440.0,
+      "has_midi": true
+    },
+    "_ぞ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.888,
+      "median_pitch_hz": 278.2,
+      "has_midi": true
+    },
+    "_ぞぜずぞぞ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 439.3,
+      "has_midi": true
+    },
+    "_た": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.847,
+      "median_pitch_hz": 277.7,
+      "has_midi": true
+    },
+    "_たたてぃたとぅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.895,
+      "median_pitch_hz": 440.0,
+      "has_midi": true
+    },
+    "_だ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.881,
+      "median_pitch_hz": 273.6,
+      "has_midi": true
+    },
+    "_だだでぃだどぅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.942,
+      "median_pitch_hz": 440.2,
+      "has_midi": true
+    },
+    "_ち": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.864,
+      "median_pitch_hz": 275.9,
+      "has_midi": true
+    },
+    "_ちぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.783,
+      "median_pitch_hz": 276.1,
+      "has_midi": true
+    },
+    "_ちぇちちちぇちゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.857,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_ちちょちちゅちぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.85,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_ちゃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.855,
+      "median_pitch_hz": 275.0,
+      "has_midi": true
+    },
+    "_ちゃちゃちちゃちゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.886,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_ちゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.77,
+      "median_pitch_hz": 278.3,
+      "has_midi": true
+    },
+    "_ちゅちゅちゃちょちゃ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.851,
+      "median_pitch_hz": 439.4,
+      "has_midi": true
+    },
+    "_ちょ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.874,
+      "median_pitch_hz": 276.1,
+      "has_midi": true
+    },
+    "_ちょちぇちゅちょちょ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.817,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_つ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.816,
+      "median_pitch_hz": 280.7,
+      "has_midi": true
+    },
+    "_つぁ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.885,
+      "median_pitch_hz": 274.0,
+      "has_midi": true
+    },
+    "_つぁつぁつぃつぁつ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.825,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_つぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.848,
+      "median_pitch_hz": 274.2,
+      "has_midi": true
+    },
+    "_つぃつぉつぃつつぇ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.837,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_つぇ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.841,
+      "median_pitch_hz": 276.2,
+      "has_midi": true
+    },
+    "_つぇつぃつぃつぇつぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.846,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_つぉ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.799,
+      "median_pitch_hz": 274.7,
+      "has_midi": true
+    },
+    "_つぉつぇつつぉつぉ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.825,
+      "median_pitch_hz": 439.9,
+      "has_midi": true
+    },
+    "_つつつぁつぉつぁ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.837,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_て": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.791,
+      "median_pitch_hz": 273.6,
+      "has_midi": true
+    },
+    "_てぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.906,
+      "median_pitch_hz": 279.8,
+      "has_midi": true
+    },
+    "_てぃてゅあてゅてゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.886,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_てぃとてぃとぅて↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.854,
+      "median_pitch_hz": 439.9,
+      "has_midi": true
+    },
+    "_ててぃてぃてた↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.871,
+      "median_pitch_hz": 439.8,
+      "has_midi": true
+    },
+    "_てゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.904,
+      "median_pitch_hz": 282.0,
+      "has_midi": true
+    },
+    "_てゅえてゅおてゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.921,
+      "median_pitch_hz": 440.2,
+      "has_midi": true
+    },
+    "_で": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.893,
+      "median_pitch_hz": 276.8,
+      "has_midi": true
+    },
+    "_でぃ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.911,
+      "median_pitch_hz": 281.4,
+      "has_midi": true
+    },
+    "_でぃでゅあでゅでゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 11,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.944,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_でぃどでぃどぅで↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.923,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_ででぃでぃでだ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.903,
+      "median_pitch_hz": 439.5,
+      "has_midi": true
+    },
+    "_でゅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.897,
+      "median_pitch_hz": 280.5,
+      "has_midi": true
+    },
+    "_でゅえでゅおでゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.923,
+      "median_pitch_hz": 440.2,
+      "has_midi": true
+    },
+    "_でゅんてゅんでゅ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 10,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.922,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_と": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.88,
+      "median_pitch_hz": 278.4,
+      "has_midi": true
+    },
+    "_とぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 3,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.91,
+      "median_pitch_hz": 280.8,
+      "has_midi": true
+    },
+    "_とぅとぅたとた↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.858,
+      "median_pitch_hz": 440.1,
+      "has_midi": true
+    },
+    "_とてとぅとと↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.873,
+      "median_pitch_hz": 440.2,
+      "has_midi": true
+    },
+    "_ど": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.872,
+      "median_pitch_hz": 279.4,
+      "has_midi": true
+    },
+    "_どぅ": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.917,
+      "median_pitch_hz": 281.6,
+      "has_midi": true
+    },
+    "_どぅどぅだどだ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.912,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_どでどぅどど↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.901,
+      "median_pitch_hz": 439.7,
+      "has_midi": true
+    },
+    "_な": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.896,
+      "median_pitch_hz": 280.8,
+      "has_midi": true
+    },
+    "_ななになぬ↑": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 12,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.959,
+      "median_pitch_hz": 439.6,
+      "has_midi": true
+    },
+    "_に": {
+      "status": "OK",
+      "issues": [],
+      "phones_count": 4,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.891,
+      "median_pitch_hz": 279.6,
+      "has_midi": true
+    },
+    "_にぇ": {
+      "status": "FAIL",
+      "issues": [
+        "Отсутствует файл .TextGrid",
+        "Отсутствует файл _f0.csv",
+        "Отсутствует _pipeline_summary.json",
+        "Не сгенерирован MIDI файл"
+      ],
+      "phones_count": 0,
+      "collapsed_phones": [],
+      "voiced_ratio": 0.0,
+      "median_pitch_hz": 0.0,
+      "has_midi": false
     }
   },
-  "quality_score_percent": 92.5
+  "quality_score_percent": 98.8
 }
