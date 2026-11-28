@@ -1,11 +1,50 @@
-# === Виртуальные окружения и кэш Python ===
-__pycache__/
-*.py[cod]
-*$py.class
+# === Виртуальные окружения и сборка Python ===
 .venv/
 venv/
 env/
-*.log
+ENV/
+**/.venv/
+**/venv/
+**/env/
+models/STARS/.venv/
+build/
+**/build/
+build_contrib/
+dist/
+**/dist/
+*.egg-info/
+**/*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# === Кэш Python и байткод ===
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Аудиофайлы и войсбанки (получаются через скачивание или генерацию) ===
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.wma
+*.opus
+samples/
+**/samples/
+teto_reference.wav
+test_waves/
+**/test_waves/
+reconstructed/
+**/reconstructed/
+
+# === Кэш частот и ресемплеров UTAU ===
+*.frq
+*.mrq
+*_wav.frq
 
 # === Веса нейросетей и бинарные дампы признаков ===
 *.ckpt
@@ -13,33 +52,111 @@ env/
 *.pth
 *.onnx
 *.bin
+*.safetensors
 *.npy
+*.npz
 *.data
+*.idx
+*.h5
+*.h5py
+*.hdf5
+*.pkl
+*.pickle
 
-# === Директории чекпоинтов ===
+# === Директории чекпоинтов и весов ===
 checkpoints/
+**/checkpoints/
+ckpt/
+**/ckpt/
+weights/
+**/weights/
 models/STARS/checkpoints/
 models/SOFA/ckpt/
 models/RMVPE/weights/
+models/seed-vc/checkpoints/
 models/pretrained_mandarin_singing/
 
-# === Датасеты и промежуточные аудио/данные ===
+# === Датасеты и промежуточные аудио/бинарные данные ===
+data/
+**/data/
+**/data*/
+segments/
+**/segments/
 models/datasets/
 models/STARS/data/
+models/SOFA/data/
 models/SOFA/data*/
 models/SOFA/segments/
 models/benchmark/data/
 
-# === Тяжёлые тестовые сэмплы и отчёты ===
-samples/
-models/tests/reports/
-models/benchmark/reports/
+# === Выходные артефакты пайплайна, тесты и генерация ===
+output/
+**/output/
 test-*/
 test_*/
+stars_temp/
+**/stars_temp/
+midi/
+**/midi/
+textgrid/
+**/textgrid/
 validation_plots/
+**/validation_plots/
 
-# === Системные файлы ===
+# === Сгенерированные отчёты, дампы и результаты выравнивания ===
+report
+report.txt
+**/report.txt
+validation_report.json
+*_pipeline_summary.json
+summary.json
+output.json
+*.TextGrid
+*.mid
+*.midi
+*_f0.csv
+models/tests/reports/
+models/benchmark/reports/
+reports/
+**/reports/
+
+# === Кэш загрузок и Hugging Face Hub ===
+.cache/
+**/.cache/
+*.lock
+*.metadata
+*.incomplete
+*.TAG
+blobs/
+**/blobs/
+
+# === Логи, временные файлы и запуски ===
+*.log
+lightning_logs/
+**/lightning_logs/
+runs/
+**/runs/
+ruff.log
+garbages/
+flagged/
+experimental/
+tmp/
+temp/
+**/tmp/
+**/temp/
+*.tmp
+*.temp
+
+# === Системные файлы и IDE ===
 .DS_Store
 Thumbs.db
 .vscode/
+**/.vscode/
 .idea/
+**/.idea/
+*.swp
+*.swo
+*~
+.pytest_cache/
+.coverage
+htmlcov/
