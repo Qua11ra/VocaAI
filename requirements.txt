@@ -1,0 +1,88 @@
+# ------------------------------------------------------------------------------
+# Core ML & Deep Learning
+# ------------------------------------------------------------------------------
+# Примечание для PyTorch: для CPU версии ставится через index-url:
+# pip install torch==2.14.1+cpu torchaudio==2.11.1+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1.0,<3.0.0
+torchaudio>=0.8.0
+torchvision
+sympy==1.14.0
+networkx==3.4.2
+safetensors==0.8.0
+transformers==5.20.2
+tokenizers==0.23.3
+huggingface_hub==2.5.0
+
+# ------------------------------------------------------------------------------
+# Audio & Speech Processing
+# ------------------------------------------------------------------------------
+# ВАЖНО: numpy зафиксирован на ветке 1.26.x, а scipy на 1.14.x для полной совместимости
+# с numba, C API PyTorch и rvc.
+numpy==1.26.4
+scipy==1.14.1
+librosa==0.11.0
+soundfile==0.14.0
+audioread==3.1.0
+soxr==1.1.0
+pydub==0.25.1
+pyworld==0.3.5
+praat-parselmouth==0.4.7
+torchcrepe==0.0.24
+resampy==0.4.3
+pyloudnorm==0.2.0
+julius==0.2.8
+pystoi==0.4.1
+torch-stoi==0.2.3
+
+# Кодеки и контейнеры
+# ВАЖНО: av==12.0.0 содержит автономный бинарный wheel и совместим с Linux glibc
+av==12.0.0
+descript-audio-codec==1.0.0
+descript-audiotools==0.7.2
+
+# ------------------------------------------------------------------------------
+# RVC & Fairseq Dependencies
+# ------------------------------------------------------------------------------
+rvc==0.3.5
+fairseq==0.12.2
+faiss-cpu==1.16.0
+poethepoet==0.49.0
+python-dotenv==1.2.4
+python-multipart==0.0.32
+tensorboardX==2.6.5
+tensorboard==2.20.0
+bitarray==3.12.4
+Cython==3.3.2
+sacrebleu==2.6.0
+portalocker==4.4.2
+tabulate==0.10.0
+lxml==6.2.0
+
+# ------------------------------------------------------------------------------
+# Configuration & Core Utilities
+# ------------------------------------------------------------------------------
+hydra-core==1.0.7
+omegaconf==2.0.6
+antlr4-python3-runtime==4.8
+PyYAML==6.0.3
+click==8.1.8
+tqdm==4.70.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+cffi==2.1.1
+pycparser==3.11
+filelock==4.1.0
+fsspec==2026.9.0
+packaging==26.3
+pillow==12.2.0
+protobuf==7.36.2
+numba==0.68.1
+llvmlite==0.50.0
+scikit-learn==1.7.2
+joblib==1.6.0
+einops==0.8.2
+rich==15.0.0
+typer==0.15.4
+requests==2.34.2
+urllib3==2.8.0
+regex==2026.9.29

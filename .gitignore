@@ -74,7 +74,7 @@ models/STARS/checkpoints/
 models/SOFA/ckpt/
 models/RMVPE/weights/
 models/seed-vc/checkpoints/
-models/pretrained_mandarin_singing/
+models/TETO_RVC/
 
 # === Датасеты и промежуточные аудио/бинарные данные ===
 data/

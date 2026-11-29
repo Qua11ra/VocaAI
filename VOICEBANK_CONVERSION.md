@@ -41,16 +41,16 @@ VocaAI/
 
 ## 🏗️ Архитектурный анализ
 
-### Выбор модели: Seed-VC v2 (hubert-bsqvae)
+### Выбор модели: Seed-VC v2 vs Seed-VC v1-svc vs RVC
 
-| Параметр | v1.0 SVC (whisper-base-f0-44k) | **v2.0 (hubert-bsqvae)** ← выбрано |
-|---|---|---|
-| Частота | 44100 Hz | 22050 Hz |
-| Контент-энкодер | Whisper-small | HuBERT-large + ASTRAL-Quantization |
-| Вокодер | BigVGAN v2 44k | BigVGAN v2 22k |
-| Акцент/стиль | ❌ | ✅ AR-модель (опционально) |
-| Подавление акцента источника | Среднее | **Лучшее** |
-| Параметры | 200M | 67M (CFM) + 90M (AR) |
+| Параметр | Seed-VC v1.0 SVC | Seed-VC v2.0 (hubert-bsqvae) | **RVC (Retrieval-based)** ← с чекпоинтом |
+|---|---|---|---|
+| Частота | 44100 Hz | 22050 Hz | До 48000 Hz (ресемплинг в 44100 Hz) |
+| Парадигма | Zero-shot (по WAV-референсу) | Zero-shot (по WAV-референсу) | **Fine-tuned (.pth чекпоинт + .index)** |
+| Контент-энкодер | Whisper-base | HuBERT-large + ASTRAL-Q | HuBERT-base (16 kHz) |
+| Скорость | Медленно (CFM диффузия) | Медленно (CFM диффузия) | **Ультра-быстро (прямой проход GAN)** |
+| Четкость фонем CVC | Хорошая | Средняя (сглаживание) | **Высокая** (защита согласных `--protect`) |
+| Сохранение F0 ноты | Встроенный RMVPE | Неявный F0 | **Нативный RMVPE / Harvest** |
 
 > [!NOTE]
 > v2 использует 22050 Hz — Awata (44100 Hz) будет автоматически ресемплирован librosa внутри `convert_voice_with_streaming`. Выходной файл будет в 22050 Hz. Это нормально для OpenUtau/UTAU.
@@ -134,16 +134,22 @@ python convert_single.py \
 | `--source` | *(обязательный)* | Исходный .wav файл |
 | `--reference` | *(обязательный)* | Референс .wav (15–25 сек) |
 | `--output` | *(обязательный)* | Путь к выходному .wav |
+| `--model-version` | `'v2'` | Выбор модели: `v2` (22kHz), `v1-svc` (Singing F0 44.1kHz), `v1-vc` (Speech 22kHz) |
 | `--diffusion-steps` | `30` | Шаги диффузии (25–50 = качество, 4–10 = скорость) |
 | `--length-adjust` | `1.0` | Не менять длительность |
-| `--intelligibility-cfg-rate` | `0.7` | CFG разборчивости контента |
-| `--similarity-cfg-rate` | `0.7` | CFG схожести с референсом |
-| `--convert-style` | `False` | Конвертация акцента/стиля через AR |
-| `--top-p` | `0.9` | Top-p AR-сэмплирования |
-| `--temperature` | `1.0` | Температура AR |
-| `--repetition-penalty` | `1.0` | Штраф повторений AR |
-| `--cfm-checkpoint` | `None` | Путь к CFM .pth (None = авто HF) |
-| `--ar-checkpoint` | `None` | Путь к AR .pth (None = авто HF) |
+| `--similarity-cfg-rate` | `0.7` | CFG схожести с референсом (в v1: `inference-cfg-rate`) |
+| `--intelligibility-cfg-rate` | `0.7` | `[v2]` CFG разборчивости контента |
+| `--convert-style` | `False` | `[v2]` Конвертация акцента/стиля через AR |
+| `--top-p` | `0.9` | `[v2]` Top-p AR-сэмплирования |
+| `--temperature` | `1.0` | `[v2]` Температура AR |
+| `--repetition-penalty` | `1.0` | `[v2]` Штраф повторений AR |
+| `--f0-condition` | `None` | `[v1]` Принудительно включить F0 (для v1-svc по умолчанию True) |
+| `--auto-f0-adjust` | `False` | `[v1]` Авто-подстройка F0 под референс |
+| `--semi-tone-shift` | `0` | `[v1]` Сдвиг тона в полутонах |
+| `--cfm-checkpoint` | `None` | `[v2]` Путь к CFM .pth |
+| `--ar-checkpoint` | `None` | `[v2]` Путь к AR .pth |
+| `--checkpoint` | `None` | `[v1]` Путь к DiT .pth |
+| `--config` | `None` | `[v1]` Путь к YAML конфигу |
 
 > [!TIP]
 > Прослушайте `test_output/a_converted.wav`. Если тембр хороший — запускайте батч. Если слишком похож на оригинал → увеличьте `--similarity-cfg-rate` до 0.9. Если плохая разборчивость → увеличьте `--intelligibility-cfg-rate`.
@@ -172,17 +178,19 @@ python batch_convert_voicebank.py \
 | `--voicebank` | *(обязательный)* | Путь к исходному войсбанку |
 | `--reference` | *(обязательный)* | Референс .wav |
 | `--output` | *(обязательный)* | Выходная папка нового войсбанка |
+| `--model-version` | `'v2'` | Выбор модели: `v2` (22kHz), `v1-svc` (Singing F0 44.1kHz), `v1-vc` (Speech 22kHz) |
 | `--char-name` | `"Converted CVC Rus"` | Имя персонажа в character.txt |
 | `--diffusion-steps` | `30` | Шаги диффузии |
 | `--length-adjust` | `1.0` | Корректировка длины |
-| `--intelligibility-cfg-rate` | `0.7` | CFG разборчивости |
-| `--similarity-cfg-rate` | `0.7` | CFG схожести |
-| `--convert-style` | `False` | AR акцент/стиль |
-| `--top-p` | `0.9` | Top-p AR |
-| `--temperature` | `1.0` | Температура AR |
-| `--repetition-penalty` | `1.0` | Штраф повторений AR |
-| `--cfm-checkpoint` | `None` | CFM .pth (None = авто HF) |
-| `--ar-checkpoint` | `None` | AR .pth (None = авто HF) |
+| `--similarity-cfg-rate` | `0.7` | CFG схожести (в v1: `inference-cfg-rate`) |
+| `--intelligibility-cfg-rate` | `0.7` | `[v2]` CFG разборчивости |
+| `--convert-style` | `False` | `[v2]` AR акцент/стиль |
+| `--top-p` | `0.9` | `[v2]` Top-p AR |
+| `--temperature` | `1.0` | `[v2]` Температура AR |
+| `--repetition-penalty` | `1.0` | `[v2]` Штраф повторений AR |
+| `--f0-condition` | `None` | `[v1]` Принудительно включить F0 (для v1-svc по умолчанию True) |
+| `--auto-f0-adjust` | `False` | `[v1]` Авто-подстройка F0 под референс |
+| `--semi-tone-shift` | `0` | `[v1]` Сдвиг высоты тона в полутонах |
 | `--resume` | *флаг* | Пропустить уже готовые файлы |
 | `--convert-breath` | *флаг* | Конвертировать файлы дыхания |
 
@@ -330,11 +338,23 @@ python convert_single.py \
     --reference teto_reference.wav \
     --output test_output/a_test.wav
 
-# 3. Полный батч
+# 3. Полный батч (Вариант А: RVC — обученный чекпоинт, максимальная скорость и четкость)
 python batch_convert_voicebank.py \
     --voicebank models/benchmark/data/Awata_Weak_CVC_Rus \
     --reference teto_reference.wav \
-    --output output/Teto_CVC_Rus \
-    --char-name "Kasane Teto CVC Rus" \
+    --output output/Teto_CVC_Rus_rvc \
+    --model-version rvc \
+    --rvc-model-path models/TETO_RVC/KasaneTeto.pth \
+    --rvc-index-path models/TETO_RVC/KasaneTeto.index \
+    --char-name "Kasane Teto CVC Rus (RVC)" \
+    --resume
+
+# 3. Полный батч (Вариант Б: Seed-VC v1-svc — zero-shot 44.1k F0)
+python batch_convert_voicebank.py \
+    --voicebank models/benchmark/data/Awata_Weak_CVC_Rus \
+    --reference teto_reference.wav \
+    --output output/Teto_CVC_Rus_v1 \
+    --model-version v1-svc \
+    --char-name "Kasane Teto CVC Rus (v1-svc)" \
     --resume
 ```
