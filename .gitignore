@@ -75,6 +75,7 @@ models/SOFA/ckpt/
 models/RMVPE/weights/
 models/seed-vc/checkpoints/
 models/TETO_RVC/
+models/MIKU_RVC/
 
 # === Датасеты и промежуточные аудио/бинарные данные ===
 data/
