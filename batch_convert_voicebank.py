@@ -56,6 +56,22 @@ import sys
 import shutil
 import time
 
+import torch
+# Совместимость с PyTorch 2.6+ (где weights_only=True по умолчанию ломает fairseq/hubert)
+_orig_torch_load = torch.load
+def _compat_torch_load(*args, **kwargs):
+    if 'weights_only' not in kwargs:
+        kwargs['weights_only'] = False
+    return _orig_torch_load(*args, **kwargs)
+torch.load = _compat_torch_load
+
+try:
+    import fairseq.data.dictionary
+    if hasattr(torch.serialization, 'add_safe_globals'):
+        torch.serialization.add_safe_globals([fairseq.data.dictionary.Dictionary])
+except Exception:
+    pass
+
 from vc_engine import VoiceConverter, detect_device
 
 BREATH_PATTERNS = ('_息', 'bre', 'abre', 'arebre')

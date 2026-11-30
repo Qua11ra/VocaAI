@@ -18,6 +18,21 @@ import time
 import traceback
 import torch
 
+# Совместимость с PyTorch 2.6+ (где weights_only=True по умолчанию ломает fairseq и hubert)
+try:
+    import fairseq.data.dictionary
+    if hasattr(torch.serialization, 'add_safe_globals'):
+        torch.serialization.add_safe_globals([fairseq.data.dictionary.Dictionary])
+except Exception:
+    pass
+
+_orig_torch_load = torch.load
+def _compat_torch_load(*args, **kwargs):
+    if 'weights_only' not in kwargs:
+        kwargs['weights_only'] = False
+    return _orig_torch_load(*args, **kwargs)
+torch.load = _compat_torch_load
+
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
 SEED_VC_DIR = os.path.join(THIS_DIR, 'models', 'seed-vc')
 RVC_DIR = os.path.join(THIS_DIR, 'models', 'RVC')
